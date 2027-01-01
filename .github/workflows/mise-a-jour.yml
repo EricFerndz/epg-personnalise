@@ -38,37 +38,55 @@ jobs:
         run: |
           cp config/channels.json xmltvfr/config/channels.json
           cp config/config.json xmltvfr/config/config.json
-     
-            - name: Vérifier les identifiants des chaînes
+
+      - name: Vérifier les identifiants des chaînes
         run: |
           python - <<'PY'
           import json
-          import os
+          from pathlib import Path
 
-          with open("config/channels.json", encoding="utf-8") as f:
+          with open("xmltvfr/config/channels.json", encoding="utf-8") as f:
               selected = json.load(f)
 
-          print("Nombre de chaînes sélectionnées :", len(selected))
+          dossier = Path("xmltvfr/resources/channel_config")
+          fichiers = list(dossier.rglob("*.json")) if dossier.exists() else []
 
-          for root, dirs, files in os.walk("xmltvfr/resources"):
-              for file in files:
-                  if file.endswith(".json"):
-                      print("Fichier de référence :", os.path.join(root, file))
+          print("Chaînes sélectionnées :", len(selected))
+          print("Fichiers de référence :", len(fichiers))
+
+          contenus = [p.read_text(encoding="utf-8") for p in fichiers]
+
+          for chaine in selected:
+              trouvee = any('"' + chaine + '"' in contenu for contenu in contenus)
+              print(("OK : " if trouvee else "ABSENTE : ") + chaine)
           PY
-    
+
       - name: Générer le guide
         working-directory: xmltvfr
         run: php manager.php export
 
       - name: Vérifier le fichier généré
         run: |
-          test -s xmltvfr/var/export/xmltv_fr_selection_personnalisee.xml
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+
+          fichier = "xmltvfr/var/export/xmltv_fr_selection_personnalisee.xml"
+          racine = ET.parse(fichier).getroot()
+
+          chaines = len(racine.findall("channel"))
+          programmes = len(racine.findall("programme"))
+
+          print("Chaînes générées :", chaines)
+          print("Programmes générés :", programmes)
+
+          if chaines == 0 or programmes == 0:
+              raise SystemExit("ERREUR : le guide est vide ou incomplet.")
+          PY
 
       - name: Préparer la publication
         run: |
           cp xmltvfr/var/export/xmltv_fr_selection_personnalisee.xml ./xmltv_fr_selection_personnalisee.xml
 
-      
       - name: Corriger les icônes de classification
         run: |
           python - <<'PY'
@@ -84,7 +102,6 @@ jobs:
                       rating.remove(icone)
 
           arbre.write(fichier, encoding="utf-8", xml_declaration=True)
-
           print("Correction des pictogrammes terminée.")
           PY
 
