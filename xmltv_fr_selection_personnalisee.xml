@@ -5085,7 +5085,7 @@
   <programme start="20270101042600 +0100" stop="20270101051500 +0100" channel="Arte.fr">
     <title lang="fr">Pause</title>
     <category lang="fr">Magazine</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/1/15179133.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/4/15178423.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -5226,6 +5226,7 @@
   </programme>
   <programme start="20270101194500 +0100" stop="20270101200500 +0100" channel="Arte.fr">
     <title lang="fr">Arte journal</title>
+    <sub-title lang="fr">L'Ukraine suspendue aux élections de 2027 en Europe</sub-title>
     <desc lang="fr">Chaque jour, la rédaction franco-allemande d'ARTE Journal propose une approche européenne et culturelle de l'actualité. Un regard original sur le monde.</desc>
     <category lang="fr">Journal</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/3/1/16184135.jpg" />
@@ -5866,7 +5867,7 @@
     </credits>
     <date>2026</date>
     <category lang="fr">Nature</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/18e1f079958f450398211c15656ef4d0/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a3b391d43849486da27e59f9a879bf52/version/0/width/640/height/360" />
     <country lang="fr">français</country>
     <episode-num system="xmltv_ns">0.2.</episode-num>
     <subtitles type="teletext" />
@@ -5894,7 +5895,7 @@
     </credits>
     <date>2026</date>
     <category lang="fr">Nature</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/18e1f079958f450398211c15656ef4d0/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a3b391d43849486da27e59f9a879bf52/version/0/width/640/height/360" />
     <country lang="fr">français</country>
     <episode-num system="xmltv_ns">0.3.</episode-num>
     <subtitles type="teletext" />
@@ -7978,7 +7979,7 @@
     </credits>
     <date>2025</date>
     <category lang="fr">Nature</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/18e1f079958f450398211c15656ef4d0/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a3b391d43849486da27e59f9a879bf52/version/0/width/640/height/360" />
     <country lang="fr">français</country>
     <episode-num system="xmltv_ns">0.4.</episode-num>
     <subtitles type="teletext" />
@@ -9065,6 +9066,7 @@
   </programme>
   <programme start="20270101060000 +0100" stop="20270101083000 +0100" channel="BFMTV.fr">
     <title lang="fr">BFM Première</title>
+    <sub-title lang="fr">Édition spéciale : Tempête Éric : une bombe météorologique</sub-title>
     <category lang="fr">Journal</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/7/4/15179479.jpg" />
     <rating system="CSA">
@@ -9089,6 +9091,7 @@
   </programme>
   <programme start="20270101100000 +0100" stop="20270101120000 +0100" channel="BFMTV.fr">
     <title lang="fr">Arnaud direct</title>
+    <sub-title lang="fr">Édition spéciale du 1er janvier 2027</sub-title>
     <category lang="fr">Magazine d'information</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/5/4/15179457.jpg" />
     <rating system="CSA">
@@ -31031,7 +31034,7 @@
     <title lang="fr">Charlie et ses drôles de dames</title>
     <desc lang="fr">Trois intrépides et jolies jeunes femmes travaillant pour un mystérieux milliardaire sont chargées de retrouver le créateur d'un logiciel révolutionnaire.</desc>
     <category lang="fr">Film d'aventures</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/4/4/16811449.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/3/16593332.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -31183,7 +31186,7 @@
     <title lang="fr">Charlie et ses drôles de dames</title>
     <desc lang="fr">Trois intrépides et jolies jeunes femmes travaillant pour un mystérieux milliardaire sont chargées de retrouver le créateur d'un logiciel révolutionnaire.</desc>
     <category lang="fr">Film d'aventures</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/4/4/16811449.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/3/16593332.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -34408,7 +34411,7 @@
     <title lang="fr">Grand Prix, tours d'honneur</title>
     <desc lang="fr">Un magazine rétrospective consacré aux saisons 2026 de Formule 1 et de MotoGP, diffusées cette année encore sur les chaînes Canal+. Autour de Julien Fébreau, les spécialistes des deux disciplines reviennent sur les meilleurs moments de l'année, avec Margot Laffitte et Laurent Dupin pour la Formule 1, et Laurent Rigal et Jules Deremble pour le MotoGP. La saison 2026 a consacré le jeune Kimi Antonelli en Formule 1, à 20 ans à peine, et a vu le nouveau couronnement de Marc Marquez en MotoGP.</desc>
     <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/0/15179033.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/0/15179044.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -34583,7 +34586,7 @@
     <title lang="fr">Grand Prix, tours d'honneur</title>
     <desc lang="fr">Un magazine rétrospective consacré aux saisons 2026 de Formule 1 et de MotoGP, diffusées cette année encore sur les chaînes Canal+. Autour de Julien Fébreau, les spécialistes des deux disciplines reviennent sur les meilleurs moments de l'année, avec Margot Laffitte et Laurent Dupin pour la Formule 1, et Laurent Rigal et Jules Deremble pour le MotoGP. La saison 2026 a consacré le jeune Kimi Antonelli en Formule 1, à 20 ans à peine, et a vu le nouveau couronnement de Marc Marquez en MotoGP.</desc>
     <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/0/15179033.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/0/15179044.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -34989,7 +34992,7 @@
     <title lang="fr">Grand Prix, tours d'honneur</title>
     <desc lang="fr">Un magazine rétrospective consacré aux saisons 2026 de Formule 1 et de MotoGP, diffusées cette année encore sur les chaînes Canal+. Autour de Julien Fébreau, les spécialistes des deux disciplines reviennent sur les meilleurs moments de l'année, avec Margot Laffitte et Laurent Dupin pour la Formule 1, et Laurent Rigal et Jules Deremble pour le MotoGP. La saison 2026 a consacré le jeune Kimi Antonelli en Formule 1, à 20 ans à peine, et a vu le nouveau couronnement de Marc Marquez en MotoGP.</desc>
     <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/0/15179033.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/4/0/15179044.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -41085,7 +41088,7 @@
     </credits>
     <date>1945</date>
     <category lang="fr">Comédie</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/1e4d97175b5e46f28f3333bb73ef27e6/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/09b1987d005b444ebe59ca804561a4d6/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <rating system="CSA">
       <value>Tout public</value>
@@ -41127,6 +41130,7 @@
   </programme>
   <programme start="20270105202100 +0100" stop="20270105205000 +0100" channel="CinePlusClassic.fr">
     <title lang="fr">Forever Cinéma</title>
+    <sub-title lang="fr">Autrefois le futur : la science-fiction de 1950</sub-title>
     <desc lang="fr">Guidés par le seul plaisir de la découverte et de la transmission, des journalistes font revivre les petites et les grandes histoires du cinématographe, sans hiérarchie de genre ou de forme.</desc>
     <date>2026</date>
     <category lang="fr">Culture</category>
@@ -49990,7 +49994,7 @@
     <title lang="fr">Greenland, le dernier refuge</title>
     <desc lang="fr">Alors qu'une pluie de météorites s'abat sur la Terre, une famille tente par tous les moyens de se rendre au Groenland où l'armée dispose de bunkers.</desc>
     <category lang="fr">Film de suspense</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/7/16831758.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/2/6/15703621.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -53227,7 +53231,7 @@
     <title lang="fr">Demain tout commence</title>
     <desc lang="fr">Un fêtard irresponsable se retrouve père malgré lui, s'occupe de sa fille et assiste, dépité, au retour de la mère de l'enfant après huit ans d'absence.</desc>
     <category lang="fr">Comédie dramatique</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/4/2/16883242.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/7/15717752.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -58615,194 +58619,6 @@
     <category lang="fr">Emission sportive</category>
     <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/c/3/d/img-1002413372.jpg?tqsm4a" />
   </programme>
-  <programme start="20270108055000 +0100" stop="20270108064000 +0100" channel="DAZN.fr">
-    <title lang="fr">Allez l'Union</title>
-    <sub-title lang="fr">Episode 3</sub-title>
-    <desc lang="fr">De retour en D1 après 48 ans d'absence, l'Union Saint-Gilloise renaît de ses cendres pour contaminer le football belge avec sa bonne humeur et son état d'esprit conquérant. Vivez le conte de fées de ce club historique, à travers cinq épisodes riches en émotion.</desc>
-    <credits>
-      <producer>Gilles Simonet</producer>
-      <guest>Jonas Bager</guest>
-      <guest>Éder Álvarez Balanta</guest>
-      <guest>Philippe Bormans</guest>
-      <guest>Christian Burgess</guest>
-      <guest> DaniëSpreutels</guest>
-      <guest>Charles De Ketelaere</guest>
-      <guest>Ivan Del Molino</guest>
-      <guest>Laurent Deraedt</guest>
-      <guest>Guillaume François</guest>
-      <guest>Karel Geraerts</guest>
-      <guest>Dino Hotic</guest>
-      <guest>Ismaël Kandouss</guest>
-      <guest>Artur Kopyt</guest>
-      <guest>Kacper Kozlowski</guest>
-      <guest>Noa Lang</guest>
-      <guest>Loïc Lapoussin</guest>
-      <guest>Amani Lazare</guest>
-      <guest>Pedro Lubamba</guest>
-      <guest>Senne Lynen</guest>
-      <guest>Koki Machida</guest>
-      <guest>Damien Marcq</guest>
-      <guest>Clinton Mata</guest>
-      <guest>Felice Mazzu</guest>
-      <guest>Annelies Menten</guest>
-      <guest>Thibaut Meyer</guest>
-      <guest>Simon Mignolet</guest>
-      <guest>Kaoru Mitoma</guest>
-      <guest>Anthony Moris</guest>
-      <guest>Alex Muzio</guest>
-      <guest>Casper Nielsen</guest>
-    </credits>
-    <date>2022</date>
-    <category lang="fr">Football</category>
-    <category lang="fr">Documentaire sportif</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/8/5/c/img-102145112.jpg?tjn5jt" />
-  </programme>
-  <programme start="20270108064000 +0100" stop="20270108070000 +0100" channel="DAZN.fr">
-    <title lang="fr">Season of greatness</title>
-    <sub-title lang="fr">Lyon</sub-title>
-    <category lang="fr">Football</category>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/9/f/e/img-1001971449.jpg?tjn4hg" />
-  </programme>
-  <programme start="20270108070000 +0100" stop="20270108085000 +0100" channel="DAZN.fr">
-    <title lang="fr">AC Monza / AC Milan</title>
-    <sub-title lang="fr">Football. Serie A 17e journée.</sub-title>
-    <desc lang="fr">Retransmission d'un match du championnat d'Italie de football, appelé Serie A. Il s'agit de la plus prestigieuse compétition de football d'Italie. Placée sous la supervision de la Fédération italienne de football, elle a été fondée en 1898. </desc>
-    <date>2026</date>
-    <category lang="fr">Football</category>
-    <category lang="fr">Emission sportive</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/5/4/0/img-1002393669.jpg?tqfnom" />
-  </programme>
-  <programme start="20270108085000 +0100" stop="20270108092000 +0100" channel="DAZN.fr">
-    <title lang="fr">Inside Serie A</title>
-    <desc lang="fr">Ce magazine, avec des analyses, commentaires et interviews, vous fait découvrir le championnat italien de football en vous montrant les plus beaux buts et les résumés des plus belles affiches.</desc>
-    <date>2026</date>
-    <category lang="fr">Football</category>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/7/2/9/img-1002416423.jpg?tqugw8" />
-  </programme>
-  <programme start="20270108092000 +0100" stop="20270108111500 +0100" channel="DAZN.fr">
-    <title lang="fr">Rayo Vallecano / Atlético Madrid</title>
-    <sub-title lang="fr">Football. Liga 18e journée.</sub-title>
-    <desc lang="fr">Diffusion d'un match de LaLiga EA Sports, championnat d'Espagne de football, la plus haute compétition de football d'Espagne. Cette compétition professionnelle, placée sous la supervision de la Fédération espagnole de football, a été fondée en 1928 et s'appelle Primera Division jusqu'en 2008. Elle se nomme ensuite Liga BBVA jusqu'en 2016 puis LaLiga Santander de 2016 à 2023. A partir de 2023, elle se nomme LaLiga EA Sports pour des raisons de sponsoring.</desc>
-    <date>2026</date>
-    <category lang="fr">Football</category>
-    <category lang="fr">Emission sportive</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/c/d/f/img-1002393564.jpg?tqfntv" />
-  </programme>
-  <programme start="20270108111500 +0100" stop="20270108114500 +0100" channel="DAZN.fr">
-    <title lang="fr">LaLiga Show</title>
-    <sub-title lang="fr">Episode 18</sub-title>
-    <date>2026</date>
-    <category lang="fr">Football</category>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/2/7/d/img-1002413426.jpg?tqsmmz" />
-  </programme>
-  <programme start="20270108114500 +0100" stop="20270108121500 +0100" channel="DAZN.fr">
-    <title lang="fr">Clubland</title>
-    <sub-title lang="fr">Roma - Feyenoord</sub-title>
-    <desc lang="fr">Traditions, héros ou joueurs turbulents, Club Land s'intéresse aux clubs les plus mythiques de l'histoire du ballon rond.</desc>
-    <credits>
-      <producer>Chris Appleby</producer>
-      <producer>James Graham</producer>
-      <producer>Evan Harding</producer>
-      <producer>Vince Villani</producer>
-    </credits>
-    <date>2016</date>
-    <category lang="fr">Magazine sportif</category>
-    <category lang="fr">Magazine</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/4/8/d/img-1001971076.jpg?tjn5eq" />
-  </programme>
-  <programme start="20270108121500 +0100" stop="20270108124500 +0100" channel="DAZN.fr">
-    <title lang="fr">Ligue 1 Show</title>
-    <date>2026</date>
-    <category lang="fr">Football</category>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/8/2/9/img-1002416424.jpg?tquh97" />
-  </programme>
-  <programme start="20270108124500 +0100" stop="20270108143500 +0100" channel="DAZN.fr">
-    <title lang="fr">Lens / Paris-SG</title>
-    <sub-title lang="fr">Football. Ligue 1 McDonald's 15e  journée .</sub-title>
-    <desc lang="fr">Diffusion d'un match de Ligue 1, championnat de football opposant dix-huit clubs professionnels français. Le championnat de France de football de 1re division est appelé D1 de 1972 à 2002, puis il devient la Ligue 1. De 2017 à 2020, il s'appelle Ligue 1 Conforama pour des raisons de sponsoring. A partir 2020, il se nomme Ligue 1 Uber Eats avant de devenir la Ligue 1 McDonald's à partir de la saison 2024/2025.</desc>
-    <date>2026</date>
-    <category lang="fr">Football</category>
-    <category lang="fr">Emission sportive</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/7/2/0/img-1002393639.jpg?tqjcw1" />
-  </programme>
-  <programme start="20270108143500 +0100" stop="20270108162500 +0100" channel="DAZN.fr">
-    <title lang="fr">AC Monza / AC Milan</title>
-    <sub-title lang="fr">Football. Serie A 17e journée.</sub-title>
-    <desc lang="fr">Retransmission d'un match du championnat d'Italie de football, appelé Serie A. Il s'agit de la plus prestigieuse compétition de football d'Italie. Placée sous la supervision de la Fédération italienne de football, elle a été fondée en 1898. </desc>
-    <date>2026</date>
-    <category lang="fr">Football</category>
-    <category lang="fr">Emission sportive</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/5/4/0/img-1002393669.jpg?tqfnom" />
-  </programme>
-  <programme start="20270108162500 +0100" stop="20270108165500 +0100" channel="DAZN.fr">
-    <title lang="fr">Inside Serie A</title>
-    <desc lang="fr">Ce magazine, avec des analyses, commentaires et interviews, vous fait découvrir le championnat italien de football en vous montrant les plus beaux buts et les résumés des plus belles affiches.</desc>
-    <date>2026</date>
-    <category lang="fr">Football</category>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/7/2/9/img-1002416423.jpg?tqugw8" />
-  </programme>
-  <programme start="20270108165500 +0100" stop="20270108185000 +0100" channel="DAZN.fr">
-    <title lang="fr">Rayo Vallecano / Atlético Madrid</title>
-    <sub-title lang="fr">Football. Liga 18e journée.</sub-title>
-    <desc lang="fr">Diffusion d'un match de LaLiga EA Sports, championnat d'Espagne de football, la plus haute compétition de football d'Espagne. Cette compétition professionnelle, placée sous la supervision de la Fédération espagnole de football, a été fondée en 1928 et s'appelle Primera Division jusqu'en 2008. Elle se nomme ensuite Liga BBVA jusqu'en 2016 puis LaLiga Santander de 2016 à 2023. A partir de 2023, elle se nomme LaLiga EA Sports pour des raisons de sponsoring.</desc>
-    <date>2026</date>
-    <category lang="fr">Football</category>
-    <category lang="fr">Emission sportive</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/c/d/f/img-1002393564.jpg?tqfntv" />
-  </programme>
-  <programme start="20270108185000 +0100" stop="20270108192000 +0100" channel="DAZN.fr">
-    <title lang="fr">LaLiga Show</title>
-    <sub-title lang="fr">Episode 18</sub-title>
-    <date>2026</date>
-    <category lang="fr">Football</category>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/2/7/d/img-1002413426.jpg?tqsmmz" />
-  </programme>
-  <programme start="20270108192000 +0100" stop="20270108195000 +0100" channel="DAZN.fr">
-    <title lang="fr">Clubland</title>
-    <sub-title lang="fr">Roma - Feyenoord</sub-title>
-    <desc lang="fr">Traditions, héros ou joueurs turbulents, Club Land s'intéresse aux clubs les plus mythiques de l'histoire du ballon rond.</desc>
-    <credits>
-      <producer>Chris Appleby</producer>
-      <producer>James Graham</producer>
-      <producer>Evan Harding</producer>
-      <producer>Vince Villani</producer>
-    </credits>
-    <date>2016</date>
-    <category lang="fr">Magazine sportif</category>
-    <category lang="fr">Magazine</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/4/8/d/img-1001971076.jpg?tjn5eq" />
-  </programme>
-  <programme start="20270108195000 +0100" stop="20270108203500 +0100" channel="DAZN.fr">
-    <title lang="fr">Ligue 1 Show</title>
-    <date>2026</date>
-    <category lang="fr">Football</category>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/8/2/9/img-1002416424.jpg?tquh97" />
-  </programme>
-  <programme start="20270108203500 +0100" stop="20270108230000 +0100" channel="DAZN.fr">
-    <title lang="fr">Bradford / Arsenal</title>
-    <sub-title lang="fr">Football. Coupe d'Angleterre 3e 3e tour.</sub-title>
-    <desc lang="fr">Retransmission d'un match de la FA Cup ou Coupe d'Angleterre de football, prestigieuse compétition de football qui se déroule en Angleterre et au Pays de Galles. C'est la plus vieille compétition de football dans le monde, fondée en 1871. Le vainqueur est qualifié pour la Ligue Europa et participe au Community Shield contre le vainqueur de la Premier League. </desc>
-    <date>2026</date>
-    <category lang="fr">Football</category>
-    <category lang="fr">Emission sportive</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/8/7/8/img-1002416248.jpg?tquh6b" />
-  </programme>
-  <programme start="20270108230000 +0100" stop="20270109010000 +0100" channel="DAZN.fr">
-    <title lang="fr">AC Monza / AC Milan</title>
-    <sub-title lang="fr">Football. Serie A 17e journée.</sub-title>
-    <desc lang="fr">Retransmission d'un match du championnat d'Italie de football, appelé Serie A. Il s'agit de la plus prestigieuse compétition de football d'Italie. Placée sous la supervision de la Fédération italienne de football, elle a été fondée en 1898. </desc>
-    <date>2026</date>
-    <category lang="fr">Football</category>
-    <category lang="fr">Emission sportive</category>
-    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/5/4/0/img-1002393669.jpg?tqfnom" />
-  </programme>
   <programme start="20270101002700 +0100" stop="20270101013000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Saut à ski : Tournée des 4 tremplins à Garmisch-Partenkirchen</title>
     <sub-title lang="fr">HS 142 dames</sub-title>
@@ -58957,6 +58773,7 @@
   <programme start="20270102000000 +0100" stop="20270102010000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Tennis : Open d'Australie</title>
     <sub-title lang="fr">Les meilleurs moments. Open d'Australie.</sub-title>
+    <desc lang="fr">Open d'Australie. Les meilleurs moments. A Melbourne.</desc>
     <category lang="fr">Sport</category>
     <icon src="https://www.programme-tv.net/imgre/fit/~2~program~cf35dee98071bf25.jpeg/640x360/quality/80/tennis-open-d-australie.jpg" />
     <previously-shown />
@@ -59139,248 +58956,98 @@
   </programme>
   <programme start="20270103000000 +0100" stop="20270103013000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Saut à ski : Tournée des 4 tremplins à Innsbruck</title>
-    <sub-title lang="fr">Tournée des 4 Tremplins. HS 128 dames. Coupe du monde féminine de saut à ski.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~4522fd5642248f5f.jpeg/640x360/quality/80/saut-a-ski-tournee-des-4-tremplins-a-innsbruck.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">HS 128 dames</sub-title>
+    <desc lang="fr">Suivez les épreuves de la Coupe du monde de saut à ski d'Innsbruck, une station de montagne autrichienne. La première Coupe du monde de saut à ski s'est déroulée en 1979. La tournée des quatre tremplins est la plus fameuse compétition de la Coupe du monde de saut à ski avec quatre événements, deux en Allemagne et deux en Autriche. </desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/d3/6f/BcFRDoMgDADQu_RbQSoy4Sz8FErQTTKyumTJ4t197w-JpECA7Ty7hKij3hvVIqoV3mnsnyIyihwqH-8vRz2jXZJL6KxnaxytK06W0Xic_YOzUc9eYYBG8oIAZpl-iAjXDQ.jpg" />
+    <country>Autriche</country>
   </programme>
   <programme start="20270103013000 +0100" stop="20270103023000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
-    <sub-title lang="fr">Epreuve de Pokljuka. Sprint 10 km messieurs. Coupe du monde de biathlon.</sub-title>
-    <desc lang="fr">Coupe du monde de biathlon. Epreuve de Pokljuka. Sprint 10 km messieurs.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~a5144517f79b239c.jpeg/640x360/quality/80/biathlon-coupe-du-monde-a-pokljuka.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Sprint 10 km messieurs</sub-title>
+    <desc lang="fr">Diffusion de l'étape de Coupe du monde de biathlon disputée dans la station slovène de Pokljuka. Situé dans un paysage pittoresque des Alpes juliennes, le centre sportif moderne de Pokljuka organise régulièrement les épreuves de biathlon. En générale les épreuves de relais, poursuite et sprint s'y tenaient. </desc>
+    <category lang="fr">Biathlon</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/6f/bb/BcFRDsIgDADQu_TbwcAuoZyFn1bKnI5I7JaYGO_ue18QNoUM9-MYlosvfuu8qrmudeNpvNVsMtvdbX-dtXiZEwZi4USC2ohR5IqVQmptoYbuMVa4QGd7QoawzJ8YI_z-.jpg" />
+    <country>Slovénie</country>
   </programme>
   <programme start="20270103023000 +0100" stop="20270103031500 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
-    <sub-title lang="fr">Epreuve de Kranjska Gora. Slalom géant messieurs. 1re manche. Coupe du monde féminine de ski alpin.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Kranjska Gora. Slalom géant messieurs. 1re manche.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b1de0e5f688cc106.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-kranjska-gora.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Slalom géant messieurs. 1re manche</sub-title>
+    <desc lang="fr">Suivez l'épreuve de la Coupe du monde de ski alpin de Kranjska Gora, une station de ski située dans les pittoresques Alpes juliennes au nord de la Slovénie. Les épreuves de slalom et slalom géant s'y tenait chaque année. </desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/65/e5/BcHbDoMgDADQf-nzBNspOr6FlwL1TkZWl5iY_fvOuSGyCnhYzrOqDzbYtfAsaorklZv6EdVG9TDpeH9zsKmjNDI9-zzlDvE1RkZ20ZGg42GYzFZneEBh3cED9u1FRPD7Aw.jpg" />
+    <country>Slovénie</country>
   </programme>
   <programme start="20270103031500 +0100" stop="20270103040000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
-    <sub-title lang="fr">Epreuve de Kranjska Gora. Slalom géant messieurs. 2e manche. Coupe du monde féminine de ski alpin.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Kranjska Gora. Slalom géant messieurs. 2e manche.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b1de0e5f688cc106.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-kranjska-gora.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Slalom géant messieurs. 2e manche</sub-title>
+    <desc lang="fr">Suivez l'épreuve de la Coupe du monde de ski alpin de Kranjska Gora, une station de ski située dans les pittoresques Alpes juliennes au nord de la Slovénie. Les épreuves de slalom et slalom géant s'y tenait chaque année. </desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/65/e5/BcHbDoMgDADQf-nzBNspOr6FlwL1TkZWl5iY_fvOuSGyCnhYzrOqDzbYtfAsaorklZv6EdVG9TDpeH9zsKmjNDI9-zzlDvE1RkZ20ZGg42GYzFZneEBh3cED9u1FRPD7Aw.jpg" />
+    <country>Slovénie</country>
   </programme>
   <programme start="20270103040000 +0100" stop="20270103050000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
-    <sub-title lang="fr">Epreuve de Pokljuka. Sprint 7,5 km dames. Coupe du monde féminine de biathlon.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de biathlon. Epreuve de Pokljuka. Sprint 7,5 km dames.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~30459419a4e825da.jpeg/640x360/quality/80/biathlon-coupe-du-monde-a-pokljuka.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20270103050000 +0100" stop="20270103060000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
-    <sub-title lang="fr">Epreuve de Pokljuka. Sprint 10 km messieurs. Coupe du monde de biathlon.</sub-title>
-    <desc lang="fr">Coupe du monde de biathlon. Epreuve de Pokljuka. Sprint 10 km messieurs.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~a5144517f79b239c.jpeg/640x360/quality/80/biathlon-coupe-du-monde-a-pokljuka.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20270103060000 +0100" stop="20270103070000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Jeux olympiques : Home of the Olympics</title>
-    <sub-title lang="fr">Hall of Fame : Milano Cortina 2026</sub-title>
-    <desc lang="fr">Retour sur les meilleurs moments des XXVes Jeux olympiques d'hiver de Milan-Cortina, qui ont eu lieu, en Italie, du 6 au 22 février 2026. Quelles nations ont remporté le plus de médailles et de titres, la France a-t-elle brillé avec ses biathlètes, ses skieurs et ses patineurs ? Quels ont été les plus beaux moments de cette olympiade italienne ? Le tout, résumé en une heure.</desc>
-    <category lang="fr">Culture Infos</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~693531879b6a723d.jpeg/640x360/quality/80/jeux-olympiques-home-of-the-olympics.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20270103070000 +0100" stop="20270103080000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Tadej Pogacar : Anatomy of a Goat</title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~82bc331f087aa041.jpeg/640x360/quality/80/tadej-pogacar-anatomy-of-a-goat.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20270103080000 +0100" stop="20270103083000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Saut à ski : Tournée des 4 tremplins à Innsbruck</title>
-    <sub-title lang="fr">Tournée des 4 Tremplins. HS 128 dames. Coupe du monde féminine de saut à ski.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~4522fd5642248f5f.jpeg/640x360/quality/80/saut-a-ski-tournee-des-4-tremplins-a-innsbruck.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20270103083000 +0100" stop="20270103090000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
-    <sub-title lang="fr">Epreuve de Kranjska Gora. Slalom géant messieurs. 1re manche. Coupe du monde féminine de ski alpin.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Kranjska Gora. Slalom géant messieurs. 1re manche.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b1de0e5f688cc106.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-kranjska-gora.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20270103090000 +0100" stop="20270103093000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
-    <sub-title lang="fr">Epreuve de Kranjska Gora. Slalom géant messieurs. 2e manche. Coupe du monde féminine de ski alpin.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Kranjska Gora. Slalom géant messieurs. 2e manche.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b1de0e5f688cc106.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-kranjska-gora.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20270103093000 +0100" stop="20270103100000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Chalet Club</title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~75fa60550f7edfae.jpeg/640x360/quality/80/chalet-club.jpg" />
-  </programme>
-  <programme start="20270103100000 +0100" stop="20270103110000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
-    <sub-title lang="fr">Epreuve de Kranjska Gora. Slalom messieurs. 1re manche. Coupe du monde féminine de ski alpin.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Kranjska Gora. Slalom messieurs. 1re manche.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~4353425431069e96.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-kranjska-gora.jpg" />
-  </programme>
-  <programme start="20270103110000 +0100" stop="20270103113500 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Chalet Club</title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~75fa60550f7edfae.jpeg/640x360/quality/80/chalet-club.jpg" />
-  </programme>
-  <programme start="20270103113500 +0100" stop="20270103125500 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
-    <sub-title lang="fr">Epreuve de Pokljuka. Relais 4x7,5 km messieurs. Coupe du monde de biathlon.</sub-title>
-    <desc lang="fr">Coupe du monde de biathlon. Epreuve de Pokljuka. Relais 4x7,5 km messieurs.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~ab30dc20660f38de.jpeg/640x360/quality/80/biathlon-coupe-du-monde-a-pokljuka.jpg" />
-  </programme>
-  <programme start="20270103125500 +0100" stop="20270103140000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
-    <sub-title lang="fr">Epreuve de Kranjska Gora. Slalom messieurs. 2e manche. Coupe du monde féminine de ski alpin.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Kranjska Gora. Slalom messieurs. 2e manche.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b1de0e5f688cc106.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-kranjska-gora.jpg" />
-  </programme>
-  <programme start="20270103140000 +0100" stop="20270103141500 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Chalet Club</title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~75fa60550f7edfae.jpeg/640x360/quality/80/chalet-club.jpg" />
-  </programme>
-  <programme start="20270103141500 +0100" stop="20270103153000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
-    <sub-title lang="fr">Epreuve de Pokljuka. Relais 4x6 km dames. Coupe du monde féminine de biathlon.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de biathlon. Epreuve de Pokljuka. Relais 4x6 km dames.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~563e14b77d6648ac.jpeg/640x360/quality/80/biathlon-coupe-du-monde-a-pokljuka.jpg" />
-  </programme>
-  <programme start="20270103153000 +0100" stop="20270103163000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Ski de fond : Coupe du monde aux Rousses</title>
-    <sub-title lang="fr">Epreuve des Rousses. Tour de Ski. 15 km libre messieurs. Coupe du monde de ski de fond.</sub-title>
-    <desc lang="fr">Coupe du monde de ski de fond. Epreuve des Rousses. Tour de Ski. 15 km libre messieurs.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~2929720e84306451.jpeg/640x360/quality/80/ski-de-fond-coupe-du-monde-aux-rousses.jpg" />
-  </programme>
-  <programme start="20270103163000 +0100" stop="20270103184500 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Saut à ski : Tournée des 4 tremplins à Innsbruck</title>
-    <sub-title lang="fr">Tournée des 4 Tremplins. HS 128 messieurs. Tournée des 4 tremplins. Coupe du monde masculine de saut à ski.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b5272274f6280033.jpeg/640x360/quality/80/saut-a-ski-tournee-des-4-tremplins-a-innsbruck.jpg" />
-  </programme>
-  <programme start="20270103184500 +0100" stop="20270103193000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
-    <sub-title lang="fr">Epreuve de Pokljuka. Relais 4x7,5 km messieurs. Coupe du monde de biathlon.</sub-title>
-    <desc lang="fr">Coupe du monde de biathlon. Epreuve de Pokljuka. Relais 4x7,5 km messieurs.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~ab30dc20660f38de.jpeg/640x360/quality/80/biathlon-coupe-du-monde-a-pokljuka.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20270103193000 +0100" stop="20270103200000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
-    <sub-title lang="fr">Epreuve de Pokljuka. Relais 4x6 km dames. Coupe du monde féminine de biathlon.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de biathlon. Epreuve de Pokljuka. Relais 4x6 km dames.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~563e14b77d6648ac.jpeg/640x360/quality/80/biathlon-coupe-du-monde-a-pokljuka.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20270103200000 +0100" stop="20270103220000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Snooker : Open d'Angleterre</title>
-    <sub-title lang="fr">Open d'Angleterre. Finale . Ali Carter / Mark Williams. Home Nations Series.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~d64f16f668f4947d.jpeg/640x360/quality/80/snooker-open-d-angleterre.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20270103220000 +0100" stop="20270103224500 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
-    <sub-title lang="fr">Epreuve de Kranjska Gora. Slalom messieurs. 1re manche. Coupe du monde féminine de ski alpin.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Kranjska Gora. Slalom messieurs. 1re manche.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~4353425431069e96.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-kranjska-gora.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20270103224500 +0100" stop="20270103233000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
-    <sub-title lang="fr">Epreuve de Kranjska Gora. Slalom messieurs. 2e manche. Coupe du monde féminine de ski alpin.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Kranjska Gora. Slalom messieurs. 2e manche.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b1de0e5f688cc106.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-kranjska-gora.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20270103233000 +0100" stop="20270104000000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Ski de fond : Coupe du monde aux Rousses</title>
-    <sub-title lang="fr">Epreuve des Rousses. Tour de Ski. 15 km libre messieurs. Coupe du monde de ski de fond.</sub-title>
-    <desc lang="fr">Coupe du monde de ski de fond. Epreuve des Rousses. Tour de Ski. 15 km libre messieurs.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~2929720e84306451.jpeg/640x360/quality/80/ski-de-fond-coupe-du-monde-aux-rousses.jpg" />
-    <previously-shown />
-  </programme>
-  <programme start="20270104000000 +0100" stop="20270104013000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Saut à ski : Tournée des 4 tremplins à Innsbruck</title>
-    <sub-title lang="fr">HS 128 messieurs : Tournée des 4 tremplins</sub-title>
-    <desc lang="fr">Suivez les épreuves de la Coupe du monde de saut à ski d'Innsbruck, une station de montagne autrichienne. La première Coupe du monde de saut à ski s'est déroulée en 1979. La tournée des quatre tremplins est la plus fameuse compétition de la Coupe du monde de saut à ski avec quatre événements, deux en Allemagne et deux en Autriche. </desc>
-    <category lang="fr">Ski</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/e5/74/BcHbDoIwDADQf-mzbFA3afYte-loQS4Li8XExPjvnvOFwqaQ4HldzVL22a-VFzVXVVbu2kvNOrPDTcf5luzvM_GkJEG5hCJUaMRe4hyikgz4cFtb4AaVbYcEQ-w_iAi_Pw.jpg" />
-    <country>Autriche</country>
-  </programme>
-  <programme start="20270104013000 +0100" stop="20270104030000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Snooker : Open d'Angleterre</title>
-    <sub-title lang="fr">Finale  : Ali Carter / Mark Williams</sub-title>
-    <desc lang="fr">La finale de l'Open d'Angleterre 2026 oppose l'Anglais Ali Carter au Gallois Mark Williams au Brentwood Centre. Ce duel de vétérans du circuit mondial, dont l'âge combiné frôle les 100 ans, promet une confrontation tactique et historique, au meilleur des 17 frames. Entré dans le tournoi à la 25e place mondiale, Ali Carter a l'opportunité en cas de victoire de réintégrer l'élite du Top 16 mondial. De son côté, s'il l'emporte, Mark Williams, triple champion du monde, améliorerait, à 51 ans, son propre record du plus vieux vainqueur d'un tournoi classé de l'histoire du snooker.</desc>
-    <category lang="fr">Billard et snooker</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/6a/ad/BcFLDoQgDADQu3Q9gjR8lLOwqVIdP0RiNTGZzN197wcDCUOE73VViUknvRSaWVThvFBTTxZpRHY17sedk3YZ7Uje5D54i2g69qGnwVvXIbopqLXO8IFCskEE49oHEeH_Ag.jpg" />
-    <country>Grande - Bretagne</country>
-  </programme>
-  <programme start="20270104030000 +0100" stop="20270104040000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
-    <sub-title lang="fr">Relais 4x7,5 km messieurs</sub-title>
-    <desc lang="fr">Le relais 4x7,5 km messieurs de la 4e étape de la coupe du monde à Pokljuka, en Slovénie, marque la reprise du circuit mondial, juste après la trêve des fêtes. La course se déroule au Sportni Center Triglav, un plateau boisé situé à plus de 1300 mètres d'altitude, dans le parc national du Triglav. La Norvège, la France, portée par Eric Perrot, et la Suède sont les trois nations favorites pour cette course masculine.</desc>
-    <category lang="fr">Biathlon</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/71/4f/BcFRDoMgDADQu_R7AsIU5Sz8lLZxTonEarJk2d333hcKqkCC13U1Tdlmu1ZcRE0VXrFrp6h2qruh_bg529HNRMxekOgZxoguIg8lTn3hOYTJvNsCD6ioGyToB_fx3sPvDw.jpg" />
-    <country>Slovénie</country>
-  </programme>
-  <programme start="20270104040000 +0100" stop="20270104050000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
-    <sub-title lang="fr">Relais 4x6 km dames</sub-title>
+    <sub-title lang="fr">Sprint 7,5 km dames</sub-title>
     <desc lang="fr">Diffusion de l'étape de Coupe du monde de biathlon disputée dans la station slovène de Pokljuka. Situé dans un paysage pittoresque des Alpes juliennes, le centre sportif moderne de Pokljuka organise régulièrement les épreuves de biathlon. En général les épreuves de relais, poursuite et sprint s'y tenaient.</desc>
     <category lang="fr">Biathlon</category>
     <icon src="https://tv7j.cdnartwhere.eu/cache/i3/24/0a/BcFRDsIgDADQu_TbQWXIhLPwU2yZ0xHJOhMTs7vvvT8UUoEEz33vmrLNdmk0i5omvNDQN1EdVFfzWD9fzjbgnesU2ReJnpHiKJ7CWApOFasP5tVnuEAjfUOC6w1_zjk4Tg.jpg" />
     <country>Slovénie</country>
   </programme>
-  <programme start="20270104050000 +0100" stop="20270104070000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Snooker : Open d'Angleterre</title>
-    <sub-title lang="fr">Finale  : Ali Carter / Mark Williams</sub-title>
-    <desc lang="fr">La finale de l'Open d'Angleterre 2026 oppose l'Anglais Ali Carter au Gallois Mark Williams au Brentwood Centre. Ce duel de vétérans du circuit mondial, dont l'âge combiné frôle les 100 ans, promet une confrontation tactique et historique, au meilleur des 17 frames. Entré dans le tournoi à la 25e place mondiale, Ali Carter a l'opportunité en cas de victoire de réintégrer l'élite du Top 16 mondial. De son côté, s'il l'emporte, Mark Williams, triple champion du monde, améliorerait, à 51 ans, son propre record du plus vieux vainqueur d'un tournoi classé de l'histoire du snooker.</desc>
-    <category lang="fr">Billard et snooker</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/6a/ad/BcFLDoQgDADQu3Q9gjR8lLOwqVIdP0RiNTGZzN197wcDCUOE73VViUknvRSaWVThvFBTTxZpRHY17sedk3YZ7Uje5D54i2g69qGnwVvXIbopqLXO8IFCskEE49oHEeH_Ag.jpg" />
-    <country>Grande - Bretagne</country>
+  <programme start="20270103050000 +0100" stop="20270103060000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
+    <sub-title lang="fr">Sprint 10 km messieurs</sub-title>
+    <desc lang="fr">Diffusion de l'étape de Coupe du monde de biathlon disputée dans la station slovène de Pokljuka. Situé dans un paysage pittoresque des Alpes juliennes, le centre sportif moderne de Pokljuka organise régulièrement les épreuves de biathlon. En générale les épreuves de relais, poursuite et sprint s'y tenaient. </desc>
+    <category lang="fr">Biathlon</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/6f/bb/BcFRDsIgDADQu_TbwcAuoZyFn1bKnI5I7JaYGO_ue18QNoUM9-MYlosvfuu8qrmudeNpvNVsMtvdbX-dtXiZEwZi4USC2ohR5IqVQmptoYbuMVa4QGd7QoawzJ8YI_z-.jpg" />
+    <country>Slovénie</country>
   </programme>
-  <programme start="20270104070000 +0100" stop="20270104083000 +0100" channel="Eurosport1.fr">
+  <programme start="20270103060000 +0100" stop="20270103070000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Jeux olympiques : Home of the Olympics</title>
+    <sub-title lang="fr">Hall of Fame : Milano Cortina 2026</sub-title>
+    <desc lang="fr">Home of the Olympics, ou le magazine de la découverte des Jeux olympiques avec des reportages sur des lieux marquants et des évènements historiques liés à cette compétition, et également au travers d'intimes portraits d'athlètes inoubliables.</desc>
+    <category lang="fr">Emissions sportives</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/9b/2f/BcFRDoMgDADQu_R7wqwgyFn4KVKcUyJZXWJidve9d0MiYQjwOs8mIeqo10oLi6qcV-rah0U6kV3N-_HNUds09dninApPZiiDN9aTz26k4syITr3bAg-oJBsE6O3zQkT4_QE.jpg" />
+  </programme>
+  <programme start="20270103070000 +0100" stop="20270103080000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Tadej Pogacar : Anatomy of a Goat</title>
+    <desc lang="fr">"Tadej Pogacar : Anatomy of a Goat" décrypte la domination du champion cycliste slovène. Ce documentaire analyse ses capacités physiques hors norme (VO2 Max record) et sa polyvalence unique, capable de briller sur les pavés des classiques comme en haute montagne. Le film montre comment ce coureur réécrit l'histoire pour s'imposer comme le véritable GOAT du cyclisme moderne.</desc>
+    <category lang="fr">Cyclisme</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/c7/fc/BcFRDsIgDADQu_TbATKgjrPw09E6pyOSdSYmZnf3vR_MpAIZHsfRNRdb7NpoETVNeKWh76I6qG6mbu8PFxvFJR4RMU0hOA5z9fV2FxciYWKczLMvcIFG-oIM1-i-3ns4_w.jpg" />
+    <country>France</country>
+  </programme>
+  <programme start="20270103080000 +0100" stop="20270103083000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Saut à ski : Tournée des 4 tremplins à Innsbruck</title>
-    <sub-title lang="fr">HS 128 messieurs : Tournée des 4 tremplins</sub-title>
+    <sub-title lang="fr">HS 128 dames</sub-title>
     <desc lang="fr">Suivez les épreuves de la Coupe du monde de saut à ski d'Innsbruck, une station de montagne autrichienne. La première Coupe du monde de saut à ski s'est déroulée en 1979. La tournée des quatre tremplins est la plus fameuse compétition de la Coupe du monde de saut à ski avec quatre événements, deux en Allemagne et deux en Autriche. </desc>
     <category lang="fr">Ski</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/e5/74/BcHbDoIwDADQf-mzbFA3afYte-loQS4Li8XExPjvnvOFwqaQ4HldzVL22a-VFzVXVVbu2kvNOrPDTcf5luzvM_GkJEG5hCJUaMRe4hyikgz4cFtb4AaVbYcEQ-w_iAi_Pw.jpg" />
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/d3/6f/BcFRDoMgDADQu_RbQSoy4Sz8FErQTTKyumTJ4t197w-JpECA7Ty7hKij3hvVIqoV3mnsnyIyihwqH-8vRz2jXZJL6KxnaxytK06W0Xic_YOzUc9eYYBG8oIAZpl-iAjXDQ.jpg" />
     <country>Autriche</country>
   </programme>
-  <programme start="20270104083000 +0100" stop="20270104103000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Snooker : Open d'Irlande du Nord</title>
-    <sub-title lang="fr">Finale  : Kyren Wilson / Jak Jones</sub-title>
-    <desc lang="fr">La finale de l'Open d'Irlande du Nord 2026 oppose "The Warrior" Kyren Wilson au Gallois Jak Jones, au Waterfront Hall de Belfast. Cette affiche est une revanche de la finale du championnat du monde 2024, remportée à l'époque par Wilson (18-14). Les deux joueurs se sont qualifiés à l'issue de demi-finales particulièrement serrées, toutes deux résolues au frame décisif (6-5). Le vainqueur soulèvera le trophée Alex Higgins et empochera un chèque de 100 000 livres.</desc>
-    <category lang="fr">Billard et snooker</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/a2/41/BcFRDoMgDADQu_R7AiIG4Sz81FKcUyKxLFmy7O577wsrCkOEZ-9NYtJJ7xU3FlU57zi0m0UGkVPReb1z0saMKxZXaCrkZvIhhLwsAR1NjNZ79WobPKCiHBBhnM3HWgu_Pw.jpg" />
-    <country>Grande - Bretagne</country>
+  <programme start="20270103083000 +0100" stop="20270103090000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
+    <sub-title lang="fr">Slalom géant messieurs. 1re manche</sub-title>
+    <desc lang="fr">Suivez l'épreuve de la Coupe du monde de ski alpin de Kranjska Gora, une station de ski située dans les pittoresques Alpes juliennes au nord de la Slovénie. Les épreuves de slalom et slalom géant s'y tenait chaque année. </desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/65/e5/BcHbDoMgDADQf-nzBNspOr6FlwL1TkZWl5iY_fvOuSGyCnhYzrOqDzbYtfAsaorklZv6EdVG9TDpeH9zsKmjNDI9-zzlDvE1RkZ20ZGg42GYzFZneEBh3cED9u1FRPD7Aw.jpg" />
+    <country>Slovénie</country>
   </programme>
-  <programme start="20270104103000 +0100" stop="20270104111500 +0100" channel="Eurosport1.fr">
+  <programme start="20270103090000 +0100" stop="20270103093000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
+    <sub-title lang="fr">Slalom géant messieurs. 2e manche</sub-title>
+    <desc lang="fr">Suivez l'épreuve de la Coupe du monde de ski alpin de Kranjska Gora, une station de ski située dans les pittoresques Alpes juliennes au nord de la Slovénie. Les épreuves de slalom et slalom géant s'y tenait chaque année. </desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/65/e5/BcHbDoMgDADQf-nzBNspOr6FlwL1TkZWl5iY_fvOuSGyCnhYzrOqDzbYtfAsaorklZv6EdVG9TDpeH9zsKmjNDI9-zzlDvE1RkZ20ZGg42GYzFZneEBh3cED9u1FRPD7Aw.jpg" />
+    <country>Slovénie</country>
+  </programme>
+  <programme start="20270103093000 +0100" stop="20270103100000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Chalet Club</title>
+    <desc lang="fr">Un magazine qui revient sur toute l'actualité des sports d'hiver, en particulier sur le snowboard, le ski alpin, le biathlon, le ski de fond et le saut à ski avec des images fortes et les interviews des champions.</desc>
+    <date>2025</date>
+    <category lang="fr">Multisports</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/9f/22/BcFLDoQgDADQu3StgBVFOQubMtQ_kVhNTCZz93nvC5GEwcNy30V80EGvmWYWlTmtVJeLRWqRQ32O80lBt27ExDRFtIN11kRDfUvRNZwI0U1qKzNUkEl28NB05kVE-P0B.jpg" />
+  </programme>
+  <programme start="20270103100000 +0100" stop="20270103110000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
     <sub-title lang="fr">Slalom messieurs. 1re manche</sub-title>
     <desc lang="fr">Suivez l'épreuve de la Coupe du monde de ski alpin de Kranjska Gora, une station de ski située dans les pittoresques Alpes juliennes au nord de la Slovénie. Les épreuves de slalom et slalom géant s'y tenait chaque année. </desc>
@@ -59388,23 +59055,14 @@
     <icon src="https://tv7j.cdnartwhere.eu/cache/i3/89/f2/BcFRDoMgDADQu_R7ghZ1hbPwUyk6p0SyusTE7O5774aJNUOA13lWDdFGuxZespqSZeWmfrJqo7qbtB9fiRYdCfnOtYSpn8h5_xxHGmRmlNTjbN51gQcU1g0CdEN7ISL8_g.jpg" />
     <country>Slovénie</country>
   </programme>
-  <programme start="20270104111500 +0100" stop="20270104120000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
-    <sub-title lang="fr">Slalom messieurs. 2e manche</sub-title>
-    <desc lang="fr">Suivez l'épreuve de la Coupe du monde de ski alpin de Kranjska Gora, une station de ski située dans les pittoresques Alpes juliennes au nord de la Slovénie. Les épreuves de slalom et slalom géant s'y tenait chaque année. </desc>
-    <category lang="fr">Ski</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/65/e5/BcHbDoMgDADQf-nzBNspOr6FlwL1TkZWl5iY_fvOuSGyCnhYzrOqDzbYtfAsaorklZv6EdVG9TDpeH9zsKmjNDI9-zzlDvE1RkZ20ZGg42GYzFZneEBh3cED9u1FRPD7Aw.jpg" />
-    <country>Slovénie</country>
+  <programme start="20270103110000 +0100" stop="20270103113500 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Chalet Club</title>
+    <desc lang="fr">Un magazine qui revient sur toute l'actualité des sports d'hiver, en particulier sur le snowboard, le ski alpin, le biathlon, le ski de fond et le saut à ski avec des images fortes et les interviews des champions.</desc>
+    <date>2025</date>
+    <category lang="fr">Multisports</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/9f/22/BcFLDoQgDADQu3StgBVFOQubMtQ_kVhNTCZz93nvC5GEwcNy30V80EGvmWYWlTmtVJeLRWqRQ32O80lBt27ExDRFtIN11kRDfUvRNZwI0U1qKzNUkEl28NB05kVE-P0B.jpg" />
   </programme>
-  <programme start="20270104120000 +0100" stop="20270104133000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Saut à ski : Tournée des 4 tremplins à Innsbruck</title>
-    <sub-title lang="fr">HS 128 messieurs : Tournée des 4 tremplins</sub-title>
-    <desc lang="fr">Suivez les épreuves de la Coupe du monde de saut à ski d'Innsbruck, une station de montagne autrichienne. La première Coupe du monde de saut à ski s'est déroulée en 1979. La tournée des quatre tremplins est la plus fameuse compétition de la Coupe du monde de saut à ski avec quatre événements, deux en Allemagne et deux en Autriche. </desc>
-    <category lang="fr">Ski</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/e5/74/BcHbDoIwDADQf-mzbFA3afYte-loQS4Li8XExPjvnvOFwqaQ4HldzVL22a-VFzVXVVbu2kvNOrPDTcf5luzvM_GkJEG5hCJUaMRe4hyikgz4cFtb4AaVbYcEQ-w_iAi_Pw.jpg" />
-    <country>Autriche</country>
-  </programme>
-  <programme start="20270104133000 +0100" stop="20270104143000 +0100" channel="Eurosport1.fr">
+  <programme start="20270103113500 +0100" stop="20270103125500 +0100" channel="Eurosport1.fr">
     <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
     <sub-title lang="fr">Relais 4x7,5 km messieurs</sub-title>
     <desc lang="fr">Le relais 4x7,5 km messieurs de la 4e étape de la coupe du monde à Pokljuka, en Slovénie, marque la reprise du circuit mondial, juste après la trêve des fêtes. La course se déroule au Sportni Center Triglav, un plateau boisé situé à plus de 1300 mètres d'altitude, dans le parc national du Triglav. La Norvège, la France, portée par Eric Perrot, et la Suède sont les trois nations favorites pour cette course masculine.</desc>
@@ -59412,23 +59070,7 @@
     <icon src="https://tv7j.cdnartwhere.eu/cache/i3/71/4f/BcFRDoMgDADQu_R7AsIU5Sz8lLZxTonEarJk2d333hcKqkCC13U1Tdlmu1ZcRE0VXrFrp6h2qruh_bg529HNRMxekOgZxoguIg8lTn3hOYTJvNsCD6ioGyToB_fx3sPvDw.jpg" />
     <country>Slovénie</country>
   </programme>
-  <programme start="20270104143000 +0100" stop="20270104153000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
-    <sub-title lang="fr">Relais 4x6 km dames</sub-title>
-    <desc lang="fr">Diffusion de l'étape de Coupe du monde de biathlon disputée dans la station slovène de Pokljuka. Situé dans un paysage pittoresque des Alpes juliennes, le centre sportif moderne de Pokljuka organise régulièrement les épreuves de biathlon. En général les épreuves de relais, poursuite et sprint s'y tenaient.</desc>
-    <category lang="fr">Biathlon</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/24/0a/BcFRDsIgDADQu_TbQWXIhLPwU2yZ0xHJOhMTs7vvvT8UUoEEz33vmrLNdmk0i5omvNDQN1EdVFfzWD9fzjbgnesU2ReJnpHiKJ7CWApOFasP5tVnuEAjfUOC6w1_zjk4Tg.jpg" />
-    <country>Slovénie</country>
-  </programme>
-  <programme start="20270104153000 +0100" stop="20270104170000 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Saut à ski : Tournée des 4 tremplins à Innsbruck</title>
-    <sub-title lang="fr">HS 128 messieurs : Tournée des 4 tremplins</sub-title>
-    <desc lang="fr">Suivez les épreuves de la Coupe du monde de saut à ski d'Innsbruck, une station de montagne autrichienne. La première Coupe du monde de saut à ski s'est déroulée en 1979. La tournée des quatre tremplins est la plus fameuse compétition de la Coupe du monde de saut à ski avec quatre événements, deux en Allemagne et deux en Autriche. </desc>
-    <category lang="fr">Ski</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/e5/74/BcHbDoIwDADQf-mzbFA3afYte-loQS4Li8XExPjvnvOFwqaQ4HldzVL22a-VFzVXVVbu2kvNOrPDTcf5luzvM_GkJEG5hCJUaMRe4hyikgz4cFtb4AaVbYcEQ-w_iAi_Pw.jpg" />
-    <country>Autriche</country>
-  </programme>
-  <programme start="20270104170000 +0100" stop="20270104173000 +0100" channel="Eurosport1.fr">
+  <programme start="20270103125500 +0100" stop="20270103140000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
     <sub-title lang="fr">Slalom messieurs. 2e manche</sub-title>
     <desc lang="fr">Suivez l'épreuve de la Coupe du monde de ski alpin de Kranjska Gora, une station de ski située dans les pittoresques Alpes juliennes au nord de la Slovénie. Les épreuves de slalom et slalom géant s'y tenait chaque année. </desc>
@@ -59436,15 +59078,30 @@
     <icon src="https://tv7j.cdnartwhere.eu/cache/i3/65/e5/BcHbDoMgDADQf-nzBNspOr6FlwL1TkZWl5iY_fvOuSGyCnhYzrOqDzbYtfAsaorklZv6EdVG9TDpeH9zsKmjNDI9-zzlDvE1RkZ20ZGg42GYzFZneEBh3cED9u1FRPD7Aw.jpg" />
     <country>Slovénie</country>
   </programme>
-  <programme start="20270104173000 +0100" stop="20270104191500 +0100" channel="Eurosport1.fr">
-    <title lang="fr">Ski alpin : Coupe du monde à Flachau</title>
-    <sub-title lang="fr">Slalom géant dames. 1re manche</sub-title>
-    <desc lang="fr">Le slalom géant dames de Flachau se dispute en nocturne, marquant une grande première historique sur cette étape emblématique autrichienne de la coupe du monde de ski alpin. La course a lieu sur la piste Hermann Maier FIS World Cup, au coeur du domaine Snow Space Salzburg. En ce début de saison, la hiérarchie du slalom géant féminin est dominée par Paula Moltzan, Alice Robinson et Mikaela Shiffrin.</desc>
-    <category lang="fr">Ski</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/bd/c5/BcFRDoMgDADQu_R7AhankbPwU7AwnGTEsmSJ8e5774JAwuDg1XsT57XXpVJmUZW3QkM7WWQQOVQ8Pt_N67jgaDFETmSnMJnVUOKVU0Br5rig2luGB1SSNzgYn-aHiHD_AQ.jpg" />
-    <country>Autriche</country>
+  <programme start="20270103140000 +0100" stop="20270103141500 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Chalet Club</title>
+    <desc lang="fr">Un magazine qui revient sur toute l'actualité des sports d'hiver, en particulier sur le snowboard, le ski alpin, le biathlon, le ski de fond et le saut à ski avec des images fortes et les interviews des champions.</desc>
+    <date>2025</date>
+    <category lang="fr">Multisports</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/9f/22/BcFLDoQgDADQu3StgBVFOQubMtQ_kVhNTCZz93nvC5GEwcNy30V80EGvmWYWlTmtVJeLRWqRQ32O80lBt27ExDRFtIN11kRDfUvRNZwI0U1qKzNUkEl28NB05kVE-P0B.jpg" />
   </programme>
-  <programme start="20270104191500 +0100" stop="20270104203000 +0100" channel="Eurosport1.fr">
+  <programme start="20270103141500 +0100" stop="20270103153000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
+    <sub-title lang="fr">Relais 4x6 km dames</sub-title>
+    <desc lang="fr">Diffusion de l'étape de Coupe du monde de biathlon disputée dans la station slovène de Pokljuka. Situé dans un paysage pittoresque des Alpes juliennes, le centre sportif moderne de Pokljuka organise régulièrement les épreuves de biathlon. En général les épreuves de relais, poursuite et sprint s'y tenaient.</desc>
+    <category lang="fr">Biathlon</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/24/0a/BcFRDsIgDADQu_TbQWXIhLPwU2yZ0xHJOhMTs7vvvT8UUoEEz33vmrLNdmk0i5omvNDQN1EdVFfzWD9fzjbgnesU2ReJnpHiKJ7CWApOFasP5tVnuEAjfUOC6w1_zjk4Tg.jpg" />
+    <country>Slovénie</country>
+  </programme>
+  <programme start="20270103153000 +0100" stop="20270103163000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Ski de fond : Coupe du monde aux Rousses</title>
+    <sub-title lang="fr">Tour de Ski. 15 km libre messieurs</sub-title>
+    <desc lang="fr">Suivez les épreuves de la Coupe du monde de ski de fond disputées dans la station jurassienne des Rousses.</desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/7c/51/BcFRDoMgDADQu_R7giKthrPwU6A6N4lkdYmJ2d333g2JVSDA8zybhmij3SqvoqZK2bhrH1HtVHeT9-Nbop2LUPbJD0zoESde8ri4kYRQ-jmRebUVHlBZ3xBgwP5yzsHvDw.jpg" />
+    <country>France</country>
+  </programme>
+  <programme start="20270103163000 +0100" stop="20270103184500 +0100" channel="Eurosport1.fr">
     <title lang="fr">Saut à ski : Tournée des 4 tremplins à Innsbruck</title>
     <sub-title lang="fr">HS 128 messieurs : Tournée des 4 tremplins</sub-title>
     <desc lang="fr">Suivez les épreuves de la Coupe du monde de saut à ski d'Innsbruck, une station de montagne autrichienne. La première Coupe du monde de saut à ski s'est déroulée en 1979. La tournée des quatre tremplins est la plus fameuse compétition de la Coupe du monde de saut à ski avec quatre événements, deux en Allemagne et deux en Autriche. </desc>
@@ -59452,21 +59109,187 @@
     <icon src="https://tv7j.cdnartwhere.eu/cache/i3/e5/74/BcHbDoIwDADQf-mzbFA3afYte-loQS4Li8XExPjvnvOFwqaQ4HldzVL22a-VFzVXVVbu2kvNOrPDTcf5luzvM_GkJEG5hCJUaMRe4hyikgz4cFtb4AaVbYcEQ-w_iAi_Pw.jpg" />
     <country>Autriche</country>
   </programme>
+  <programme start="20270103184500 +0100" stop="20270103193000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
+    <sub-title lang="fr">Relais 4x7,5 km messieurs</sub-title>
+    <desc lang="fr">Le relais 4x7,5 km messieurs de la 4e étape de la coupe du monde à Pokljuka, en Slovénie, marque la reprise du circuit mondial, juste après la trêve des fêtes. La course se déroule au Sportni Center Triglav, un plateau boisé situé à plus de 1300 mètres d'altitude, dans le parc national du Triglav. La Norvège, la France, portée par Eric Perrot, et la Suède sont les trois nations favorites pour cette course masculine.</desc>
+    <category lang="fr">Biathlon</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/71/4f/BcFRDoMgDADQu_R7AsIU5Sz8lLZxTonEarJk2d333hcKqkCC13U1Tdlmu1ZcRE0VXrFrp6h2qruh_bg529HNRMxekOgZxoguIg8lTn3hOYTJvNsCD6ioGyToB_fx3sPvDw.jpg" />
+    <country>Slovénie</country>
+  </programme>
+  <programme start="20270103193000 +0100" stop="20270103200000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
+    <sub-title lang="fr">Relais 4x6 km dames</sub-title>
+    <desc lang="fr">Diffusion de l'étape de Coupe du monde de biathlon disputée dans la station slovène de Pokljuka. Situé dans un paysage pittoresque des Alpes juliennes, le centre sportif moderne de Pokljuka organise régulièrement les épreuves de biathlon. En général les épreuves de relais, poursuite et sprint s'y tenaient.</desc>
+    <category lang="fr">Biathlon</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/24/0a/BcFRDsIgDADQu_TbQWXIhLPwU2yZ0xHJOhMTs7vvvT8UUoEEz33vmrLNdmk0i5omvNDQN1EdVFfzWD9fzjbgnesU2ReJnpHiKJ7CWApOFasP5tVnuEAjfUOC6w1_zjk4Tg.jpg" />
+    <country>Slovénie</country>
+  </programme>
+  <programme start="20270103200000 +0100" stop="20270103220000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Snooker : Open d'Angleterre</title>
+    <sub-title lang="fr">Finale  : Ali Carter / Mark Williams</sub-title>
+    <desc lang="fr">La finale de l'Open d'Angleterre 2026 oppose l'Anglais Ali Carter au Gallois Mark Williams au Brentwood Centre. Ce duel de vétérans du circuit mondial, dont l'âge combiné frôle les 100 ans, promet une confrontation tactique et historique, au meilleur des 17 frames. Entré dans le tournoi à la 25e place mondiale, Ali Carter a l'opportunité en cas de victoire de réintégrer l'élite du Top 16 mondial. De son côté, s'il l'emporte, Mark Williams, triple champion du monde, améliorerait, à 51 ans, son propre record du plus vieux vainqueur d'un tournoi classé de l'histoire du snooker.</desc>
+    <category lang="fr">Billard et snooker</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/6a/ad/BcFLDoQgDADQu3Q9gjR8lLOwqVIdP0RiNTGZzN197wcDCUOE73VViUknvRSaWVThvFBTTxZpRHY17sedk3YZ7Uje5D54i2g69qGnwVvXIbopqLXO8IFCskEE49oHEeH_Ag.jpg" />
+    <country>Grande - Bretagne</country>
+  </programme>
+  <programme start="20270103220000 +0100" stop="20270103224500 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
+    <sub-title lang="fr">Slalom messieurs. 1re manche</sub-title>
+    <desc lang="fr">Suivez l'épreuve de la Coupe du monde de ski alpin de Kranjska Gora, une station de ski située dans les pittoresques Alpes juliennes au nord de la Slovénie. Les épreuves de slalom et slalom géant s'y tenait chaque année. </desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/89/f2/BcFRDoMgDADQu_R7ghZ1hbPwUyk6p0SyusTE7O5774aJNUOA13lWDdFGuxZespqSZeWmfrJqo7qbtB9fiRYdCfnOtYSpn8h5_xxHGmRmlNTjbN51gQcU1g0CdEN7ISL8_g.jpg" />
+    <country>Slovénie</country>
+  </programme>
+  <programme start="20270103224500 +0100" stop="20270103233000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
+    <sub-title lang="fr">Slalom messieurs. 2e manche</sub-title>
+    <desc lang="fr">Suivez l'épreuve de la Coupe du monde de ski alpin de Kranjska Gora, une station de ski située dans les pittoresques Alpes juliennes au nord de la Slovénie. Les épreuves de slalom et slalom géant s'y tenait chaque année. </desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/65/e5/BcHbDoMgDADQf-nzBNspOr6FlwL1TkZWl5iY_fvOuSGyCnhYzrOqDzbYtfAsaorklZv6EdVG9TDpeH9zsKmjNDI9-zzlDvE1RkZ20ZGg42GYzFZneEBh3cED9u1FRPD7Aw.jpg" />
+    <country>Slovénie</country>
+  </programme>
+  <programme start="20270103233000 +0100" stop="20270104000000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Ski de fond : Coupe du monde aux Rousses</title>
+    <sub-title lang="fr">Tour de Ski. 15 km libre messieurs</sub-title>
+    <desc lang="fr">Suivez les épreuves de la Coupe du monde de ski de fond disputées dans la station jurassienne des Rousses.</desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/7c/51/BcFRDoMgDADQu_R7giKthrPwU6A6N4lkdYmJ2d333g2JVSDA8zybhmij3SqvoqZK2bhrH1HtVHeT9-Nbop2LUPbJD0zoESde8ri4kYRQ-jmRebUVHlBZ3xBgwP5yzsHvDw.jpg" />
+    <country>France</country>
+  </programme>
+  <programme start="20270104000000 +0100" stop="20270104013000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Saut à ski : Tournée des 4 tremplins à Innsbruck</title>
+    <sub-title lang="fr">Tournée des 4 Tremplins. HS 128 messieurs. Tournée des 4 tremplins. Coupe du monde masculine de saut à ski.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b5272274f6280033.jpeg/640x360/quality/80/saut-a-ski-tournee-des-4-tremplins-a-innsbruck.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270104013000 +0100" stop="20270104030000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Snooker : Open d'Angleterre</title>
+    <sub-title lang="fr">Open d'Angleterre. Finale . Ali Carter / Mark Williams. Home Nations Series.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~d64f16f668f4947d.jpeg/640x360/quality/80/snooker-open-d-angleterre.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270104030000 +0100" stop="20270104040000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
+    <sub-title lang="fr">Epreuve de Pokljuka. Relais 4x7,5 km messieurs. Coupe du monde de biathlon.</sub-title>
+    <desc lang="fr">Coupe du monde de biathlon. Epreuve de Pokljuka. Relais 4x7,5 km messieurs.</desc>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~ab30dc20660f38de.jpeg/640x360/quality/80/biathlon-coupe-du-monde-a-pokljuka.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270104040000 +0100" stop="20270104050000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
+    <sub-title lang="fr">Epreuve de Pokljuka. Relais 4x6 km dames. Coupe du monde féminine de biathlon.</sub-title>
+    <desc lang="fr">Coupe du monde féminine de biathlon. Epreuve de Pokljuka. Relais 4x6 km dames.</desc>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~563e14b77d6648ac.jpeg/640x360/quality/80/biathlon-coupe-du-monde-a-pokljuka.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270104050000 +0100" stop="20270104070000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Snooker : Open d'Angleterre</title>
+    <sub-title lang="fr">Open d'Angleterre. Finale . Ali Carter / Mark Williams. Home Nations Series.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~d64f16f668f4947d.jpeg/640x360/quality/80/snooker-open-d-angleterre.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270104070000 +0100" stop="20270104083000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Saut à ski : Tournée des 4 tremplins à Innsbruck</title>
+    <sub-title lang="fr">Tournée des 4 Tremplins. HS 128 messieurs. Tournée des 4 tremplins. Coupe du monde masculine de saut à ski.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b5272274f6280033.jpeg/640x360/quality/80/saut-a-ski-tournee-des-4-tremplins-a-innsbruck.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270104083000 +0100" stop="20270104103000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Snooker : Open d'Irlande du Nord</title>
+    <sub-title lang="fr">Open d'Irlande du Nord. Finale . Kyren Wilson / Jak Jones. Home Nations Series.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~65c18d1afef75829.jpeg/640x360/quality/80/snooker-open-d-irlande-du-nord.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270104103000 +0100" stop="20270104111500 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
+    <sub-title lang="fr">Epreuve de Kranjska Gora. Slalom messieurs. 1re manche. Coupe du monde féminine de ski alpin.</sub-title>
+    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Kranjska Gora. Slalom messieurs. 1re manche.</desc>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~4353425431069e96.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-kranjska-gora.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270104111500 +0100" stop="20270104120000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
+    <sub-title lang="fr">Epreuve de Kranjska Gora. Slalom messieurs. 2e manche. Coupe du monde féminine de ski alpin.</sub-title>
+    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Kranjska Gora. Slalom messieurs. 2e manche.</desc>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b1de0e5f688cc106.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-kranjska-gora.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270104120000 +0100" stop="20270104133000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Saut à ski : Tournée des 4 tremplins à Innsbruck</title>
+    <sub-title lang="fr">Tournée des 4 Tremplins. HS 128 messieurs. Tournée des 4 tremplins. Coupe du monde masculine de saut à ski.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b5272274f6280033.jpeg/640x360/quality/80/saut-a-ski-tournee-des-4-tremplins-a-innsbruck.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270104133000 +0100" stop="20270104143000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
+    <sub-title lang="fr">Epreuve de Pokljuka. Relais 4x7,5 km messieurs. Coupe du monde de biathlon.</sub-title>
+    <desc lang="fr">Coupe du monde de biathlon. Epreuve de Pokljuka. Relais 4x7,5 km messieurs.</desc>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~ab30dc20660f38de.jpeg/640x360/quality/80/biathlon-coupe-du-monde-a-pokljuka.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270104143000 +0100" stop="20270104153000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Biathlon : Coupe du monde à Pokljuka</title>
+    <sub-title lang="fr">Epreuve de Pokljuka. Relais 4x6 km dames. Coupe du monde féminine de biathlon.</sub-title>
+    <desc lang="fr">Coupe du monde féminine de biathlon. Epreuve de Pokljuka. Relais 4x6 km dames.</desc>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~563e14b77d6648ac.jpeg/640x360/quality/80/biathlon-coupe-du-monde-a-pokljuka.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270104153000 +0100" stop="20270104170000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Saut à ski : Tournée des 4 tremplins à Innsbruck</title>
+    <sub-title lang="fr">Tournée des 4 Tremplins. HS 128 messieurs. Tournée des 4 tremplins. Coupe du monde masculine de saut à ski.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b5272274f6280033.jpeg/640x360/quality/80/saut-a-ski-tournee-des-4-tremplins-a-innsbruck.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270104170000 +0100" stop="20270104173000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Ski alpin : Coupe du monde à Kranjska Gora</title>
+    <sub-title lang="fr">Epreuve de Kranjska Gora. Slalom messieurs. 2e manche. Coupe du monde féminine de ski alpin.</sub-title>
+    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Kranjska Gora. Slalom messieurs. 2e manche.</desc>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b1de0e5f688cc106.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-kranjska-gora.jpg" />
+    <previously-shown />
+  </programme>
+  <programme start="20270104173000 +0100" stop="20270104191500 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Ski alpin : Coupe du monde à Flachau</title>
+    <sub-title lang="fr">Epreuve de Flachau. Slalom géant dames. 1re manche. Coupe du monde féminine de ski alpin.</sub-title>
+    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Flachau. Slalom géant dames. 1re manche.</desc>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~71b58da52bab9cf4.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-flachau.jpg" />
+  </programme>
+  <programme start="20270104191500 +0100" stop="20270104203000 +0100" channel="Eurosport1.fr">
+    <title lang="fr">Saut à ski : Tournée des 4 tremplins à Innsbruck</title>
+    <sub-title lang="fr">Tournée des 4 Tremplins. HS 128 messieurs. Tournée des 4 tremplins. Coupe du monde masculine de saut à ski.</sub-title>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b5272274f6280033.jpeg/640x360/quality/80/saut-a-ski-tournee-des-4-tremplins-a-innsbruck.jpg" />
+    <previously-shown />
+  </programme>
   <programme start="20270104203000 +0100" stop="20270104214500 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski alpin : Coupe du monde à Flachau</title>
-    <sub-title lang="fr">Slalom géant dames. 2e manche</sub-title>
-    <desc lang="fr">Le slalom géant dames de Flachau se dispute en nocturne, marquant une grande première historique sur cette étape emblématique autrichienne de la coupe du monde de ski alpin. La course a lieu sur la piste Hermann Maier FIS World Cup, au coeur du domaine Snow Space Salzburg. En ce début de saison, la hiérarchie du slalom géant féminin est dominée par Paula Moltzan, Alice Robinson et Mikaela Shiffrin.</desc>
-    <category lang="fr">Ski</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/55/df/BcHbCsMgDADQf8nzqtUlCn6LL6mmXS8yWToYjP57z_nDxCqQ4HWeXVO22a6NF1HTpK489I-oDqqHKcf7W7N1SDWgmyN5Roojl_nJIWKJKBMFZ7a-wAMa6w4JHI0_7z1cNw.jpg" />
-    <country>Autriche</country>
+    <sub-title lang="fr">Epreuve de Flachau. Slalom géant dames. 2e manche. Coupe du monde féminine de ski alpin.</sub-title>
+    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Flachau. Slalom géant dames. 2e manche.</desc>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~2040a1c9f7ab4ffc.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-flachau.jpg" />
   </programme>
   <programme start="20270104214500 +0100" stop="20270105000000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Snooker : Shenzhen Open</title>
-    <sub-title lang="fr">Finale  : Yuan Sijun / Wu Yize</sub-title>
-    <desc lang="fr">Organisé à Xi'an en 2024 et 2025 sous l'appellation Grand Prix de Xi'an, le tournoi change de localisation en 2026 pour Shenzhen. Cette épreuve fait partie des six événements prévus en Chine pour la saison 2026/2027 de snooker. La finale 2026 est 100% chinoise et oppose Yuan Sijun (n°33) à Wu Yize (n°4), tombeur de Judd Trump en demi-finale.</desc>
-    <category lang="fr">Billard et snooker</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/fc/f2/BcFRDoMgDADQu_RboWUykbPwU7FTp0SyusTE7O5774aRVSDCcp5VY7LJroVnUVNkWrmtH1FtVXeT9-M7JSuIox8wyKvHLjyEn0QhdHnI2BOTN-86QwOFdYMI5PFyzsHvDw.jpg" />
-    <country>Chine</country>
+    <sub-title lang="fr">Open de Shenzhen. Finale . Yuan Sijun / Wu Yize. Snooker Main Tour.</sub-title>
+    <desc lang="fr">Snooker Main Tour. Open de Shenzhen. Finale . Yuan Sijun / Wu Yize.</desc>
+    <category lang="fr">Sport</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~15d54aaccbc48f84.jpeg/640x360/quality/80/snooker-shenzhen-open.jpg" />
+    <previously-shown />
   </programme>
   <programme start="20270105000000 +0100" stop="20270105004500 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski alpin : Coupe du monde à Flachau</title>
@@ -59567,50 +59390,66 @@
   <programme start="20270105130000 +0100" stop="20270105140500 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski de fond : Coupe du monde à Oberstdorf</title>
     <sub-title lang="fr">Tour de ski. Mass Start 15 km classique messieurs</sub-title>
+    <desc lang="fr">Diffusion de l'étape de Coupe du monde de ski de fond disputée dans la station allemande de Oberstdorf. Dans la saison de 2022/2023, cette étape fait partie du fameux Tour de ski, une compétition de ski de fond créée en 2006 dans laquelle dames et messieurs se disputent pendent plusieurs jours dans plusieurs stations et disciplines. </desc>
     <category lang="fr">Ski</category>
     <icon src="https://tv7j.cdnartwhere.eu/cache/i3/81/34/BcFbDsIgEAXQvcy3BRkhAmvhh8e1VksknZqYmO695_ypZAFFeu77kJh00kvPM0R1tCVPY4PIJLKqun6-LWnAPgoco5q7tRy8raaF6gO8Kzc49RozXahneVMk464_ZqbjBA.jpg" />
+    <country>Allemagne</country>
   </programme>
   <programme start="20270105140500 +0100" stop="20270105154500 +0100" channel="Eurosport1.fr">
     <title lang="fr">Saut à ski : Tournée des 4 tremplins à Bischofshofen</title>
     <sub-title lang="fr">HS 142 dames : Tournée des 4 tremplins</sub-title>
+    <desc lang="fr">La Tournée des 4 tremplins féminine se conclut à Bischofshofen, en Autriche. Sur le tremplin Paul Ausserleitner (HS142), l'épreuve féminine se déroule traditionnellement la veille du concours masculin, le même jour que les qualifications des hommes.</desc>
     <category lang="fr">Ski</category>
     <icon src="https://tv7j.cdnartwhere.eu/cache/i3/87/55/BcFBDoQgDADAv_S8AmI1hLdwgUJddyUSq4mJ8e_O3JCiFPDwPY4mPuiglxrnIqqWvMSu7UWkE1kVrduZgyZDmdg5N-GAzCYhUj8xDmlES5nVr83wgRrlDx760VzWWnhe.jpg" />
+    <country>Autriche</country>
   </programme>
   <programme start="20270105154500 +0100" stop="20270105163000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski de fond : Coupe du monde à Oberstdorf</title>
     <sub-title lang="fr">Tour de ski. Mass Start 15 km classique dames</sub-title>
+    <desc lang="fr">Diffusion de l'étape de Coupe du monde de ski de fond disputée dans la station allemande de Oberstdorf. Dans la saison de 2022/2023, cette étape fait partie du fameux Tour de ski, une compétition de ski de fond créée en 2006 dans laquelle dames et messieurs se disputent pendent plusieurs jours dans plusieurs stations et disciplines. </desc>
     <category lang="fr">Ski</category>
     <icon src="https://tv7j.cdnartwhere.eu/cache/i3/3c/48/BcFLDoMgEADQu8xa-VWt5SxsBmawtpISBxMT07v73gURhcHDu7UqPuig14ILiypMK_Z1Z5FeZFNp-x0U9Ms8EE3CaeI8REuzHXHIJudIlub0VJ-6QAcF5Qse7GhO5xz8bw.jpg" />
+    <country>Allemagne</country>
   </programme>
   <programme start="20270105163000 +0100" stop="20270105174500 +0100" channel="Eurosport1.fr">
     <title lang="fr">Saut à ski : Tournée des 4 tremplins à Bischofshofen</title>
     <sub-title lang="fr">Qualifications HS 142 messieurs</sub-title>
+    <desc lang="fr">A suivre, l'épreuve de la Coupe du monde de saut à ski à Bischofshofen, une célèbre station de sports d'hiver autrichienne. Inauguré en 1941, le tremplin Paul Ausserleitner accueille traditionnellement la dernière manche de la prestigieuse Tournée des quatre tremplins.</desc>
     <category lang="fr">Ski</category>
     <icon src="https://tv7j.cdnartwhere.eu/cache/i3/0b/ee/BcFBDoIwEAXQu8xaWvgwBnuWbqZ0RJTGhimJifHuvvelJKYU6NFatRB99FuRVc0VzZt09VCzzmx3y_4-c_T3WeU6K5QHTEijKDILbmBlpKl3z7rShYrYiwIN3H8A0O8P.jpg" />
+    <country>Autriche</country>
   </programme>
   <programme start="20270105174500 +0100" stop="20270105193000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski alpin : Coupe du monde à Flachau</title>
     <sub-title lang="fr">Slalom dames. 1re manche</sub-title>
+    <desc lang="fr">Le slalom dames de la coupe du monde de ski alpin à Flachau, en Autriche, a lieu en nocturne, sur le domaine de Snow Space Salzburg. Lors de l'édition précédente du slalom nocturne de Flachau, l'Américaine Mikaela Shiffrin s'était imposée devant sa compatriote Paula Moltzan et l'Autrichienne Katharina Truppe.</desc>
     <category lang="fr">Ski</category>
     <icon src="https://tv7j.cdnartwhere.eu/cache/i3/1b/11/BcFRDoMgDADQu_R7Am3AbJyFnyLVuUkkVhMT491974LMKhDhu-9NY7LJzpUnUVOlzNy1TVQ71cUMy3qUZD3iyIhI7D5-6EOWMFJ-Z99757CQ-bUJXlBZ_xABgzuJCO4H.jpg" />
+    <country>Autriche</country>
   </programme>
   <programme start="20270105193000 +0100" stop="20270105201500 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski de fond : Coupe du monde à Oberstdorf</title>
     <sub-title lang="fr">Tour de ski. Mass Start 15 km classique messieurs</sub-title>
+    <desc lang="fr">Diffusion de l'étape de Coupe du monde de ski de fond disputée dans la station allemande de Oberstdorf. Dans la saison de 2022/2023, cette étape fait partie du fameux Tour de ski, une compétition de ski de fond créée en 2006 dans laquelle dames et messieurs se disputent pendent plusieurs jours dans plusieurs stations et disciplines. </desc>
     <category lang="fr">Ski</category>
     <icon src="https://tv7j.cdnartwhere.eu/cache/i3/81/34/BcFbDsIgEAXQvcy3BRkhAmvhh8e1VksknZqYmO695_ypZAFFeu77kJh00kvPM0R1tCVPY4PIJLKqun6-LWnAPgoco5q7tRy8raaF6gO8Kzc49RozXahneVMk464_ZqbjBA.jpg" />
+    <country>Allemagne</country>
   </programme>
   <programme start="20270105201500 +0100" stop="20270105204500 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski de fond : Coupe du monde à Oberstdorf</title>
     <sub-title lang="fr">Tour de ski. Mass Start 15 km classique dames</sub-title>
+    <desc lang="fr">Diffusion de l'étape de Coupe du monde de ski de fond disputée dans la station allemande de Oberstdorf. Dans la saison de 2022/2023, cette étape fait partie du fameux Tour de ski, une compétition de ski de fond créée en 2006 dans laquelle dames et messieurs se disputent pendent plusieurs jours dans plusieurs stations et disciplines. </desc>
     <category lang="fr">Ski</category>
     <icon src="https://tv7j.cdnartwhere.eu/cache/i3/3c/48/BcFLDoMgEADQu8xa-VWt5SxsBmawtpISBxMT07v73gURhcHDu7UqPuig14ILiypMK_Z1Z5FeZFNp-x0U9Ms8EE3CaeI8REuzHXHIJudIlub0VJ-6QAcF5Qse7GhO5xz8bw.jpg" />
+    <country>Allemagne</country>
   </programme>
   <programme start="20270105204500 +0100" stop="20270105220000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski alpin : Coupe du monde à Flachau</title>
     <sub-title lang="fr">Slalom dames. 2e manche</sub-title>
+    <desc lang="fr">Le slalom dames de la coupe du monde de ski alpin à Flachau, en Autriche, a lieu en nocturne, sur le domaine de Snow Space Salzburg. Lors de l'édition précédente du slalom nocturne de Flachau, l'Américaine Mikaela Shiffrin s'était imposée devant sa compatriote Paula Moltzan et l'Autrichienne Katharina Truppe.</desc>
     <category lang="fr">Ski</category>
     <icon src="https://tv7j.cdnartwhere.eu/cache/i3/4e/9b/BcFBDoIwEAXQu8waWhjaWnuWbr5MBZTGxsHExHh33vvRDVoo0XocTVO22W4VS1FTi2zo27uo9qq7mffXR7KdgxMXfECAd7iPkeM1shsgggl8MY-2UEcV-qREox--zEz_Ew.jpg" />
+    <country>Autriche</country>
   </programme>
   <programme start="20270105220000 +0100" stop="20270106000000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Snooker : Open d'Irlande du Nord</title>
@@ -59622,151 +59461,151 @@
   </programme>
   <programme start="20270106000000 +0100" stop="20270106004500 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski alpin : Coupe du monde à Flachau</title>
-    <sub-title lang="fr">Epreuve de Flachau. Slalom dames. 1re manche. Coupe du monde féminine de ski alpin.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Flachau. Slalom dames. 1re manche.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~2c14cc61126e0772.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-flachau.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Slalom dames. 1re manche</sub-title>
+    <desc lang="fr">Le slalom dames de la coupe du monde de ski alpin à Flachau, en Autriche, a lieu en nocturne, sur le domaine de Snow Space Salzburg. Lors de l'édition précédente du slalom nocturne de Flachau, l'Américaine Mikaela Shiffrin s'était imposée devant sa compatriote Paula Moltzan et l'Autrichienne Katharina Truppe.</desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/1b/11/BcFRDoMgDADQu_R7Am3AbJyFnyLVuUkkVhMT491974LMKhDhu-9NY7LJzpUnUVOlzNy1TVQ71cUMy3qUZD3iyIhI7D5-6EOWMFJ-Z99757CQ-bUJXlBZ_xABgzuJCO4H.jpg" />
+    <country>Autriche</country>
   </programme>
   <programme start="20270106004500 +0100" stop="20270106013000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski alpin : Coupe du monde à Flachau</title>
-    <sub-title lang="fr">Epreuve de Flachau. Slalom dames. 2e manche. Coupe du monde féminine de ski alpin.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Flachau. Slalom dames. 2e manche.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~a9061415c6d2f7a7.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-flachau.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Slalom dames. 2e manche</sub-title>
+    <desc lang="fr">Le slalom dames de la coupe du monde de ski alpin à Flachau, en Autriche, a lieu en nocturne, sur le domaine de Snow Space Salzburg. Lors de l'édition précédente du slalom nocturne de Flachau, l'Américaine Mikaela Shiffrin s'était imposée devant sa compatriote Paula Moltzan et l'Autrichienne Katharina Truppe.</desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/4e/9b/BcFBDoIwEAXQu8waWhjaWnuWbr5MBZTGxsHExHh33vvRDVoo0XocTVO22W4VS1FTi2zo27uo9qq7mffXR7KdgxMXfECAd7iPkeM1shsgggl8MY-2UEcV-qREox--zEz_Ew.jpg" />
+    <country>Autriche</country>
   </programme>
   <programme start="20270106013000 +0100" stop="20270106030000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Snooker : Open d'Irlande du Nord</title>
-    <sub-title lang="fr">Open d'Irlande du Nord. Finale . Kyren Wilson / Jak Jones. Home Nations Series.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~65c18d1afef75829.jpeg/640x360/quality/80/snooker-open-d-irlande-du-nord.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Finale  : Kyren Wilson / Jak Jones</sub-title>
+    <desc lang="fr">La finale de l'Open d'Irlande du Nord 2026 oppose "The Warrior" Kyren Wilson au Gallois Jak Jones, au Waterfront Hall de Belfast. Cette affiche est une revanche de la finale du championnat du monde 2024, remportée à l'époque par Wilson (18-14). Les deux joueurs se sont qualifiés à l'issue de demi-finales particulièrement serrées, toutes deux résolues au frame décisif (6-5). Le vainqueur soulèvera le trophée Alex Higgins et empochera un chèque de 100 000 livres.</desc>
+    <category lang="fr">Billard et snooker</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/a2/41/BcFRDoMgDADQu_R7AiIG4Sz81FKcUyKxLFmy7O577wsrCkOEZ-9NYtJJ7xU3FlU57zi0m0UGkVPReb1z0saMKxZXaCrkZvIhhLwsAR1NjNZ79WobPKCiHBBhnM3HWgu_Pw.jpg" />
+    <country>Grande - Bretagne</country>
   </programme>
   <programme start="20270106030000 +0100" stop="20270106040000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Saut à ski : Tournée des 4 tremplins à Bischofshofen</title>
-    <sub-title lang="fr">Tournée des 4 Tremplins. HS 142 dames. Tournée des 4 tremplins. Coupe du monde féminine de saut à ski.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~3d66b5872361cb8b.jpeg/640x360/quality/80/saut-a-ski-tournee-des-4-tremplins-a-bischofshofen.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">HS 142 dames : Tournée des 4 tremplins</sub-title>
+    <desc lang="fr">La Tournée des 4 tremplins féminine se conclut à Bischofshofen, en Autriche. Sur le tremplin Paul Ausserleitner (HS142), l'épreuve féminine se déroule traditionnellement la veille du concours masculin, le même jour que les qualifications des hommes.</desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/87/55/BcFBDoQgDADAv_S8AmI1hLdwgUJddyUSq4mJ8e_O3JCiFPDwPY4mPuiglxrnIqqWvMSu7UWkE1kVrduZgyZDmdg5N-GAzCYhUj8xDmlES5nVr83wgRrlDx760VzWWnhe.jpg" />
+    <country>Autriche</country>
   </programme>
   <programme start="20270106040000 +0100" stop="20270106043000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski de fond : Coupe du monde à Oberstdorf</title>
-    <sub-title lang="fr">Epreuve d'Oberstdorf. Tour de ski. Mass Start 15 km classique messieurs. Coupe du monde de ski de fond.</sub-title>
-    <desc lang="fr">Coupe du monde de ski de fond. Epreuve d'Oberstdorf. Tour de ski. Mass Start 15 km classique messieurs.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~2c8e4c088ec0908e.jpeg/640x360/quality/80/ski-de-fond-coupe-du-monde-a-oberstdorf.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Tour de ski. Mass Start 15 km classique messieurs</sub-title>
+    <desc lang="fr">Diffusion de l'étape de Coupe du monde de ski de fond disputée dans la station allemande de Oberstdorf. Dans la saison de 2022/2023, cette étape fait partie du fameux Tour de ski, une compétition de ski de fond créée en 2006 dans laquelle dames et messieurs se disputent pendent plusieurs jours dans plusieurs stations et disciplines. </desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/81/34/BcFbDsIgEAXQvcy3BRkhAmvhh8e1VksknZqYmO695_ypZAFFeu77kJh00kvPM0R1tCVPY4PIJLKqun6-LWnAPgoco5q7tRy8raaF6gO8Kzc49RozXahneVMk464_ZqbjBA.jpg" />
+    <country>Allemagne</country>
   </programme>
   <programme start="20270106043000 +0100" stop="20270106050000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski de fond : Coupe du monde à Oberstdorf</title>
-    <sub-title lang="fr">Epreuve d'Oberstdorf. Tour de ski. Mass Start 15 km classique dames. Coupe du monde féminine de ski de fond.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~3d1fb490ccdf0462.jpeg/640x360/quality/80/ski-de-fond-coupe-du-monde-a-oberstdorf.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Tour de ski. Mass Start 15 km classique dames</sub-title>
+    <desc lang="fr">Diffusion de l'étape de Coupe du monde de ski de fond disputée dans la station allemande de Oberstdorf. Dans la saison de 2022/2023, cette étape fait partie du fameux Tour de ski, une compétition de ski de fond créée en 2006 dans laquelle dames et messieurs se disputent pendent plusieurs jours dans plusieurs stations et disciplines. </desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/3c/48/BcFLDoMgEADQu8xa-VWt5SxsBmawtpISBxMT07v73gURhcHDu7UqPuig14ILiypMK_Z1Z5FeZFNp-x0U9Ms8EE3CaeI8REuzHXHIJudIlub0VJ-6QAcF5Qse7GhO5xz8bw.jpg" />
+    <country>Allemagne</country>
   </programme>
   <programme start="20270106050000 +0100" stop="20270106070000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Snooker : Open d'Irlande du Nord</title>
-    <sub-title lang="fr">Open d'Irlande du Nord. Finale . Kyren Wilson / Jak Jones. Home Nations Series.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~65c18d1afef75829.jpeg/640x360/quality/80/snooker-open-d-irlande-du-nord.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Finale  : Kyren Wilson / Jak Jones</sub-title>
+    <desc lang="fr">La finale de l'Open d'Irlande du Nord 2026 oppose "The Warrior" Kyren Wilson au Gallois Jak Jones, au Waterfront Hall de Belfast. Cette affiche est une revanche de la finale du championnat du monde 2024, remportée à l'époque par Wilson (18-14). Les deux joueurs se sont qualifiés à l'issue de demi-finales particulièrement serrées, toutes deux résolues au frame décisif (6-5). Le vainqueur soulèvera le trophée Alex Higgins et empochera un chèque de 100 000 livres.</desc>
+    <category lang="fr">Billard et snooker</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/a2/41/BcFRDoMgDADQu_R7AiIG4Sz81FKcUyKxLFmy7O577wsrCkOEZ-9NYtJJ7xU3FlU57zi0m0UGkVPReb1z0saMKxZXaCrkZvIhhLwsAR1NjNZ79WobPKCiHBBhnM3HWgu_Pw.jpg" />
+    <country>Grande - Bretagne</country>
   </programme>
   <programme start="20270106070000 +0100" stop="20270106074500 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski alpin : Coupe du monde à Flachau</title>
-    <sub-title lang="fr">Epreuve de Flachau. Slalom dames. 1re manche. Coupe du monde féminine de ski alpin.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Flachau. Slalom dames. 1re manche.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~2c14cc61126e0772.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-flachau.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Slalom dames. 1re manche</sub-title>
+    <desc lang="fr">Le slalom dames de la coupe du monde de ski alpin à Flachau, en Autriche, a lieu en nocturne, sur le domaine de Snow Space Salzburg. Lors de l'édition précédente du slalom nocturne de Flachau, l'Américaine Mikaela Shiffrin s'était imposée devant sa compatriote Paula Moltzan et l'Autrichienne Katharina Truppe.</desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/1b/11/BcFRDoMgDADQu_R7Am3AbJyFnyLVuUkkVhMT491974LMKhDhu-9NY7LJzpUnUVOlzNy1TVQ71cUMy3qUZD3iyIhI7D5-6EOWMFJ-Z99757CQ-bUJXlBZ_xABgzuJCO4H.jpg" />
+    <country>Autriche</country>
   </programme>
   <programme start="20270106074500 +0100" stop="20270106083000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski alpin : Coupe du monde à Flachau</title>
-    <sub-title lang="fr">Epreuve de Flachau. Slalom dames. 2e manche. Coupe du monde féminine de ski alpin.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Flachau. Slalom dames. 2e manche.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~a9061415c6d2f7a7.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-flachau.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Slalom dames. 2e manche</sub-title>
+    <desc lang="fr">Le slalom dames de la coupe du monde de ski alpin à Flachau, en Autriche, a lieu en nocturne, sur le domaine de Snow Space Salzburg. Lors de l'édition précédente du slalom nocturne de Flachau, l'Américaine Mikaela Shiffrin s'était imposée devant sa compatriote Paula Moltzan et l'Autrichienne Katharina Truppe.</desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/4e/9b/BcFBDoIwEAXQu8waWhjaWnuWbr5MBZTGxsHExHh33vvRDVoo0XocTVO22W4VS1FTi2zo27uo9qq7mffXR7KdgxMXfECAd7iPkeM1shsgggl8MY-2UEcV-qREox--zEz_Ew.jpg" />
+    <country>Autriche</country>
   </programme>
   <programme start="20270106083000 +0100" stop="20270106103000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Snooker : Championnat du Royaume-Uni</title>
-    <sub-title lang="fr">Championnat du Royaume-Uni. Finale . Judd Trump / Wu Yize. Snooker Main Tour.</sub-title>
-    <desc lang="fr">Snooker Main Tour. Championnat du Royaume-Uni. Finale . Judd Trump / Wu Yize.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~05b11b896e199d1a.jpeg/640x360/quality/80/snooker-championnat-du-royaume-uni.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Finale  : Judd Trump / Wu Yize</sub-title>
+    <category lang="fr">Billard et snooker</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/57/17/BcFRDoMgDADQu_R7gDQgkbPwU6A6J2Rk1cRk2d333hcyCUOE53kOickks3faWHTnupMaHxZRIk2X9r5qMqHkSlTWsKzWLdZlYnZzQeTZZ-uDfo0NHtBJDohg_XQjIvz-.jpg" />
   </programme>
   <programme start="20270106103000 +0100" stop="20270106111500 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski alpin : Coupe du monde à Flachau</title>
-    <sub-title lang="fr">Epreuve de Flachau. Slalom dames. 2e manche. Coupe du monde féminine de ski alpin.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de ski alpin. Epreuve de Flachau. Slalom dames. 2e manche.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~a9061415c6d2f7a7.jpeg/640x360/quality/80/ski-alpin-coupe-du-monde-a-flachau.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Slalom dames. 2e manche</sub-title>
+    <desc lang="fr">Le slalom dames de la coupe du monde de ski alpin à Flachau, en Autriche, a lieu en nocturne, sur le domaine de Snow Space Salzburg. Lors de l'édition précédente du slalom nocturne de Flachau, l'Américaine Mikaela Shiffrin s'était imposée devant sa compatriote Paula Moltzan et l'Autrichienne Katharina Truppe.</desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/4e/9b/BcFBDoIwEAXQu8waWhjaWnuWbr5MBZTGxsHExHh33vvRDVoo0XocTVO22W4VS1FTi2zo27uo9qq7mffXR7KdgxMXfECAd7iPkeM1shsgggl8MY-2UEcV-qREox--zEz_Ew.jpg" />
+    <country>Autriche</country>
   </programme>
   <programme start="20270106111500 +0100" stop="20270106120000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski de fond : Coupe du monde à Oberstdorf</title>
-    <sub-title lang="fr">Epreuve d'Oberstdorf. Tour de ski. Mass Start 15 km classique messieurs. Coupe du monde de ski de fond.</sub-title>
-    <desc lang="fr">Coupe du monde de ski de fond. Epreuve d'Oberstdorf. Tour de ski. Mass Start 15 km classique messieurs.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~2c8e4c088ec0908e.jpeg/640x360/quality/80/ski-de-fond-coupe-du-monde-a-oberstdorf.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Tour de ski. Mass Start 15 km classique messieurs</sub-title>
+    <desc lang="fr">Diffusion de l'étape de Coupe du monde de ski de fond disputée dans la station allemande de Oberstdorf. Dans la saison de 2022/2023, cette étape fait partie du fameux Tour de ski, une compétition de ski de fond créée en 2006 dans laquelle dames et messieurs se disputent pendent plusieurs jours dans plusieurs stations et disciplines. </desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/81/34/BcFbDsIgEAXQvcy3BRkhAmvhh8e1VksknZqYmO695_ypZAFFeu77kJh00kvPM0R1tCVPY4PIJLKqun6-LWnAPgoco5q7tRy8raaF6gO8Kzc49RozXahneVMk464_ZqbjBA.jpg" />
+    <country>Allemagne</country>
   </programme>
   <programme start="20270106120000 +0100" stop="20270106125000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski de fond : Coupe du monde à Oberstdorf</title>
-    <sub-title lang="fr">Epreuve d'Oberstdorf. Tour de ski. Mass Start 15 km classique dames. Coupe du monde féminine de ski de fond.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~3d1fb490ccdf0462.jpeg/640x360/quality/80/ski-de-fond-coupe-du-monde-a-oberstdorf.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Tour de ski. Mass Start 15 km classique dames</sub-title>
+    <desc lang="fr">Diffusion de l'étape de Coupe du monde de ski de fond disputée dans la station allemande de Oberstdorf. Dans la saison de 2022/2023, cette étape fait partie du fameux Tour de ski, une compétition de ski de fond créée en 2006 dans laquelle dames et messieurs se disputent pendent plusieurs jours dans plusieurs stations et disciplines. </desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/3c/48/BcFLDoMgEADQu8xa-VWt5SxsBmawtpISBxMT07v73gURhcHDu7UqPuig14ILiypMK_Z1Z5FeZFNp-x0U9Ms8EE3CaeI8REuzHXHIJudIlub0VJ-6QAcF5Qse7GhO5xz8bw.jpg" />
+    <country>Allemagne</country>
   </programme>
   <programme start="20270106125000 +0100" stop="20270106141500 +0100" channel="Eurosport1.fr">
     <title lang="fr">Ski de fond : Coupe du monde à Oberstdorf</title>
-    <sub-title lang="fr">Epreuve d'Oberstdorf. Tour de ski. Mass Start Heat 5 km libre dames. Coupe du monde féminine de ski de fond.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~3d1fb490ccdf0462.jpeg/640x360/quality/80/ski-de-fond-coupe-du-monde-a-oberstdorf.jpg" />
+    <sub-title lang="fr">Tour de ski. Mass Start Heat 5 km libre dames</sub-title>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/3c/48/BcFLDoMgEADQu8xa-VWt5SxsBmawtpISBxMT07v73gURhcHDu7UqPuig14ILiypMK_Z1Z5FeZFNp-x0U9Ms8EE3CaeI8REuzHXHIJudIlub0VJ-6QAcF5Qse7GhO5xz8bw.jpg" />
   </programme>
   <programme start="20270106141500 +0100" stop="20270106153000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Biathlon : Coupe du monde à Ruhpolding</title>
-    <sub-title lang="fr">Epreuve de Ruhpolding. Relais 4x6 km dames. Coupe du monde féminine de biathlon.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de biathlon. Epreuve de Ruhpolding. Relais 4x6 km dames.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~5ef713dc39d280e9.jpeg/640x360/quality/80/biathlon-coupe-du-monde-a-ruhpolding.jpg" />
+    <sub-title lang="fr">Relais 4x6 km dames</sub-title>
+    <category lang="fr">Biathlon</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/3f/29/BcFLDoMgEADQu8y6AgIKchY2Qxn8EknHJiamd-97DyRkggDLdTUOUUa5VpyJRaW8Ytc-xNwxH-J9nN8cpS-pTG5Uk1PKDqi9HY131BdjfcpkxNZmeEFF3iFAP6hbaw2_Pw.jpg" />
   </programme>
   <programme start="20270106153000 +0100" stop="20270106160000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Saut à ski : Tournée des 4 tremplins à Bischofshofen</title>
-    <sub-title lang="fr">Tournée des 4 Tremplins. HS 142 dames. Tournée des 4 tremplins. Coupe du monde féminine de saut à ski.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~3d66b5872361cb8b.jpeg/640x360/quality/80/saut-a-ski-tournee-des-4-tremplins-a-bischofshofen.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">HS 142 dames : Tournée des 4 tremplins</sub-title>
+    <desc lang="fr">La Tournée des 4 tremplins féminine se conclut à Bischofshofen, en Autriche. Sur le tremplin Paul Ausserleitner (HS142), l'épreuve féminine se déroule traditionnellement la veille du concours masculin, le même jour que les qualifications des hommes.</desc>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/87/55/BcFBDoQgDADAv_S8AmI1hLdwgUJddyUSq4mJ8e_O3JCiFPDwPY4mPuiglxrnIqqWvMSu7UWkE1kVrduZgyZDmdg5N-GAzCYhUj8xDmlES5nVr83wgRrlDx760VzWWnhe.jpg" />
+    <country>Autriche</country>
   </programme>
   <programme start="20270106160000 +0100" stop="20270106190000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Saut à ski : Tournée des 4 tremplins à Bischofshofen</title>
-    <sub-title lang="fr">Tournée des 4 Tremplins. HS 142 messieurs. Coupe du monde masculine de saut à ski.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~455d224bba726eaf.jpeg/640x360/quality/80/saut-a-ski-tournee-des-4-tremplins-a-bischofshofen.jpg" />
+    <sub-title lang="fr">HS 142 messieurs</sub-title>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/fe/cd/BcFRDoMgDADQu_R7ghBklbPwU0rn3CQj1iVLjHffeycUUoEEz-PomrLNdm20iJomdaWh76I6qG6Gt8-3ZsvzNBa8zzUKhhBiCQ4d46NydOiJzasvcING-oYEbhp_3nu4_g.jpg" />
   </programme>
   <programme start="20270106190000 +0100" stop="20270106200000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Biathlon : Coupe du monde à Ruhpolding</title>
-    <sub-title lang="fr">Epreuve de Ruhpolding. Relais 4x6 km dames. Coupe du monde féminine de biathlon.</sub-title>
-    <desc lang="fr">Coupe du monde féminine de biathlon. Epreuve de Ruhpolding. Relais 4x6 km dames.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~collection~563e14b77d6648ac.jpeg/640x360/quality/80/biathlon-coupe-du-monde-a-ruhpolding.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Relais 4x6 km dames</sub-title>
+    <category lang="fr">Biathlon</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/3f/29/BcFLDoMgEADQu8y6AgIKchY2Qxn8EknHJiamd-97DyRkggDLdTUOUUa5VpyJRaW8Ytc-xNwxH-J9nN8cpS-pTG5Uk1PKDqi9HY131BdjfcpkxNZmeEFF3iFAP6hbaw2_Pw.jpg" />
   </programme>
   <programme start="20270106200000 +0100" stop="20270106220000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Saut à ski : Tournée des 4 tremplins à Bischofshofen</title>
-    <sub-title lang="fr">Tournée des 4 Tremplins. HS 142 messieurs. Coupe du monde masculine de saut à ski.</sub-title>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~455d224bba726eaf.jpeg/640x360/quality/80/saut-a-ski-tournee-des-4-tremplins-a-bischofshofen.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">HS 142 messieurs</sub-title>
+    <category lang="fr">Ski</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/fe/cd/BcFRDoMgDADQu_R7ghBklbPwU0rn3CQj1iVLjHffeycUUoEEz-PomrLNdm20iJomdaWh76I6qG6Gt8-3ZsvzNBa8zzUKhhBiCQ4d46NydOiJzasvcING-oYEbhp_3nu4_g.jpg" />
   </programme>
   <programme start="20270106220000 +0100" stop="20270107000000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Snooker : Championnat International</title>
-    <sub-title lang="fr">Championnat international. Finale . Kyren Wilson / John Higgins. Snooker Main Tour.</sub-title>
-    <desc lang="fr">Snooker Main Tour. Championnat international. Finale . Kyren Wilson / John Higgins.</desc>
-    <category lang="fr">Sport</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~0ab25b3f17886bad.jpeg/640x360/quality/80/snooker-championnat-international.jpg" />
-    <previously-shown />
+    <sub-title lang="fr">Finale  : Kyren Wilson / John Higgins</sub-title>
+    <desc lang="fr">Après Ding Junhui en 2024 et Wu Yize en 2025, qui va s'imposer à Nankin, à l'occasion de la 12e édition du Championnat international, Kyren Wilson ou John Higgins ? Wilson (34 ans) arrive lancé après avoir remporté l'Open d'Irlande du Nord juste avant ce tournoi (11 victoires consécutives) et vise un 12e titre ranking en carrière. Higgins (51 ans) dispute quant à lui une nouvelle finale majeure à Nanjing, un an après s'être incliné (10-6) face à Wu Yize lors de l'édition précédente</desc>
+    <category lang="fr">Billard et snooker</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/23/59/BcFRDsIgDADQu_TbgWVDDGfhp7RlTkckdiYmxrv73hcqmUKG23EMy8UXv3Va1VxX2WgaLzWbzHbH-_Mtxc-xEkZRSRIXvrZ6QeSWQpt5Qabk7mOFE3SyB2TAeP6EEOD3Bw.jpg" />
+    <country>Chine</country>
   </programme>
   <programme start="20270107000000 +0100" stop="20270107013000 +0100" channel="Eurosport1.fr">
     <title lang="fr">Saut à ski : Tournée des 4 tremplins à Bischofshofen</title>
@@ -62250,6 +62089,7 @@
   </programme>
   <programme start="20270101103500 +0100" stop="20270101104000 +0100" channel="France2.fr">
     <title lang="fr">Météo Outre-mer</title>
+    <desc lang="fr">Le point sur l'évolution de la météo dans les Outre-mers, grâce à des cartes et des explications.</desc>
     <category lang="fr">Météo</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/5/6/15288659.jpg" />
     <rating system="CSA">
@@ -64830,7 +64670,7 @@
     <date>2026</date>
     <category lang="fr">Société</category>
     <category lang="fr">Politique</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/8ade16626d36429293da695832a76a2a/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/26550be005a14c5c9d51d4211d343876/version/0/width/640/height/360" />
     <country lang="fr">français</country>
     <episode-num system="xmltv_ns">0.3.</episode-num>
     <subtitles type="teletext" />
@@ -66768,6 +66608,7 @@
   <programme start="20270101050000 +0100" stop="20270101050500 +0100" channel="France3.fr">
     <title lang="fr">La p'tite librairie</title>
     <sub-title lang="fr">Les contrerimes, de Paul-Jean Toulet</sub-title>
+    <desc lang="fr">Romans, essais, classiques ou encore bandes dessinées, François Busnel vous propose chaque jour de découvrir ou redécouvrir une œuvre française ou étrangère : du lundi au dimanche sur toutes les antennes du groupe France Télévisions !</desc>
     <category lang="fr">Magazine culturel</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/8/8/15182880.jpg" />
     <rating system="CSA">
@@ -72340,7 +72181,7 @@
     </credits>
     <date>2024</date>
     <category lang="fr">Histoire</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/9fc0d3eaef7b4e429f92b7541da5722c/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/81c85cf9db8b4425b46b2018ccdc1814/version/0/width/640/height/360" />
     <country lang="fr">français</country>
     <episode-num system="xmltv_ns">17.5.</episode-num>
     <subtitles type="teletext" />
@@ -73623,6 +73464,7 @@
   <programme start="20270101050000 +0100" stop="20270101050500 +0100" channel="France3Limousin.fr">
     <title lang="fr">La p'tite librairie</title>
     <sub-title lang="fr">Les contrerimes, de Paul-Jean Toulet</sub-title>
+    <desc lang="fr">Romans, essais, classiques ou encore bandes dessinées, François Busnel vous propose chaque jour de découvrir ou redécouvrir une œuvre française ou étrangère : du lundi au dimanche sur toutes les antennes du groupe France Télévisions !</desc>
     <category lang="fr">Magazine culturel</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/8/8/15182880.jpg" />
     <rating system="CSA">
@@ -79279,7 +79121,7 @@
     </credits>
     <date>2024</date>
     <category lang="fr">Histoire</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/082b40891c58469c89e209dcc8a09391/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/f17817cb0ef3426daa927d0f9c588e64/version/0/width/640/height/360" />
     <country lang="fr">français</country>
     <episode-num system="xmltv_ns">17.5.</episode-num>
     <subtitles type="teletext" />
@@ -80718,7 +80560,7 @@
     <sub-title lang="fr">Le babysitting</sub-title>
     <desc lang="fr">Xinyan se rend compte que Tiangou a ramené du Jardin des Pierres un oeuf de Beasticon. Le singe confie le bébé Beasticon à Lan Jun, qui s'en occupe comme elle peut.</desc>
     <category lang="fr">Série d'animation</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/9/15253932.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/7/15184720.jpg" />
     <episode-num system="xmltv_ns">1.18.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
@@ -80729,7 +80571,7 @@
     <sub-title lang="fr">Le procès</sub-title>
     <desc lang="fr">Grâce à un Eclat, le Spectre Rouge organise le procès de Jade. La voici sur le banc des accusés, jugée pour toutes les mauvaises actions qu'elle a commises.</desc>
     <category lang="fr">Série d'animation</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/9/15253932.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/0/2/7/15184720.jpg" />
     <episode-num system="xmltv_ns">1.19.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
@@ -81257,7 +81099,7 @@
     <sub-title lang="fr">L'école des vampires</sub-title>
     <desc lang="fr">Oscar et Malika rejoignent Winfred à l'école des vampires. Leur ami n'est pas comme d'habitude : il doit suivre un stage pour ne plus ressentir d'émotions.</desc>
     <category lang="fr">Série d'animation</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/9/8/15248898.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/0/9/15357902.jpg" />
     <episode-num system="xmltv_ns">2.44.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
@@ -81268,7 +81110,7 @@
     <sub-title lang="fr">L'élection</sub-title>
     <desc lang="fr">Oscar et Malika tentent de trouver un foyer à Snort et Drool, des anciens esprits frappeurs qui veulent, eux aussi, devenir des esprits du foyer.</desc>
     <category lang="fr">Série d'animation</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/9/8/15248898.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/0/9/15357902.jpg" />
     <episode-num system="xmltv_ns">2.45.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
@@ -81277,6 +81119,7 @@
   <programme start="20270101170500 +0100" stop="20270101172300 +0100" channel="France4.fr">
     <title lang="fr">Okoo-koo</title>
     <sub-title lang="fr">Best-of du 1er janvier 2027</sub-title>
+    <desc lang="fr">Pour sa cinquième saison, Okoo-koo poursuit sa mission : éveiller la curiosité, encourager la créativité et accompagner les enfants dans leur découverte du monde à travers des contenus ludiques, positifs et inspirants. Cette année, l'émission se rapproche encore davantage de son public avec " Okoo, c'est chez vous ", une nouvelle séquence hebdom...</desc>
     <category lang="fr">Magazine jeunesse</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/4/16880483.jpg" />
     <rating system="CSA">
@@ -81319,6 +81162,7 @@
   <programme start="20270101175100 +0100" stop="20270101180700 +0100" channel="France4.fr">
     <title lang="fr">Okoo-koo</title>
     <sub-title lang="fr">Best-of du 1er janvier 2027</sub-title>
+    <desc lang="fr">Pour sa cinquième saison, Okoo-koo poursuit sa mission : éveiller la curiosité, encourager la créativité et accompagner les enfants dans leur découverte du monde à travers des contenus ludiques, positifs et inspirants. Cette année, l'émission se rapproche encore davantage de son public avec " Okoo, c'est chez vous ", une nouvelle séquence hebdom...</desc>
     <category lang="fr">Magazine jeunesse</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/4/16880483.jpg" />
     <rating system="CSA">
@@ -81361,6 +81205,7 @@
   <programme start="20270101183000 +0100" stop="20270101183800 +0100" channel="France4.fr">
     <title lang="fr">Okoo-koo</title>
     <sub-title lang="fr">Best-of du 1er janvier 2027</sub-title>
+    <desc lang="fr">Pour sa cinquième saison, Okoo-koo poursuit sa mission : éveiller la curiosité, encourager la créativité et accompagner les enfants dans leur découverte du monde à travers des contenus ludiques, positifs et inspirants. Cette année, l'émission se rapproche encore davantage de son public avec " Okoo, c'est chez vous ", une nouvelle séquence hebdom...</desc>
     <category lang="fr">Magazine jeunesse</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/8/4/16880483.jpg" />
     <rating system="CSA">
@@ -96576,7 +96421,7 @@
     <sub-title lang="fr">Les gardiens de la pelouse</sub-title>
     <desc lang="fr">Daisy et Monsieur Crocodile abîment un morceau de pelouse du parc. Pour se rattraper, ils créent un tas de règles pour la protéger de tous les dangers possibles.</desc>
     <category lang="fr">Série d'animation</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/4/2/15535246.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/4/8/15183849.jpg" />
     <episode-num system="xmltv_ns">0.40.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
@@ -96587,7 +96432,7 @@
     <sub-title lang="fr">Un long raccourci</sub-title>
     <desc lang="fr">Daisy et Monsieur Crocodile trichent pour ranger la chambre et entassent tout dans le placard. Mais c'est sans doute là que se trouve le jouet spécial dont ils ont besoin.</desc>
     <category lang="fr">Série d'animation</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/4/2/15535246.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/4/8/15183849.jpg" />
     <episode-num system="xmltv_ns">0.41.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
@@ -96795,7 +96640,7 @@
     <sub-title lang="fr">Tour de magie</sub-title>
     <desc lang="fr">Maman Eléphant invite Peppa et Papa Pig à faire de la magie lors de l'anniversaire d'Emily. Pendant la répétition, Papa Pig montre à Peppa son tour étape par étape.</desc>
     <category lang="fr">Série d'animation</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/6/8/16171862.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/0/0/15228009.jpg" />
     <episode-num system="xmltv_ns">7.22.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
@@ -96828,7 +96673,7 @@
     <sub-title lang="fr">Mystères</sub-title>
     <desc lang="fr">Après avoir regardé leur émission de télévision préférée, Peppa et George veulent, eux-aussi, devenir des détectives fameux. Papa Pig leur donne un mystère à élucider...</desc>
     <category lang="fr">Série d'animation</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/5/0/16172055.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/1/15187164.jpg" />
     <episode-num system="xmltv_ns">1.4.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
@@ -101407,7 +101252,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105050500 +0100" stop="20270105051600 +0100" channel="France5.fr">
+  <programme start="20270105050300 +0100" stop="20270105050400 +0100" channel="France5.fr">
     <title lang="fr">Les trois Bricochons</title>
     <sub-title lang="fr">Le Gazou-Gazou</sub-title>
     <desc lang="fr">Driss demande aux Bricochons de construire un nid pour le Gazou-Gazou. Tout excité, il veut lui offrir sa tarte. Mais les cochons découvrent que Wilf a tout inventé.</desc>
@@ -101429,7 +101274,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105051600 +0100" stop="20270105051700 +0100" channel="France5.fr">
+  <programme start="20270105050400 +0100" stop="20270105052400 +0100" channel="France5.fr">
     <title lang="fr">Les trois Bricochons</title>
     <sub-title lang="fr">La grande fête du partage</sub-title>
     <desc lang="fr">A l'occasion de la grande fête du partage, les habitants de Bois-Mignon ont hâte de pouvoir partager ensemble les cadeaux qu'ils ont apportés.</desc>
@@ -101450,7 +101295,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105051700 +0100" stop="20270105053700 +0100" channel="France5.fr">
+  <programme start="20270105052400 +0100" stop="20270105052500 +0100" channel="France5.fr">
     <title lang="fr">Les trois Bricochons</title>
     <sub-title lang="fr">Le concert de Lucie</sub-title>
     <desc lang="fr">Les Bricochons construisent une scène pour un concert afin que tout le monde puisse entendre la voix de Lucie. Mais ils découvrent qu'elle n'a pas de chanson à chanter.</desc>
@@ -101472,7 +101317,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105053700 +0100" stop="20270105054800 +0100" channel="France5.fr">
+  <programme start="20270105052500 +0100" stop="20270105054500 +0100" channel="France5.fr">
     <title lang="fr">Les trois Bricochons</title>
     <sub-title lang="fr">Les croquichoux !</sub-title>
     <desc lang="fr">Aujourd'hui, c'est dégustation de Croquichoux à Bois-Mignon. Malheureusement, ni Bruno ni les Bricochons ne parviennent à ouvrir le pot de Croquichoux.</desc>
@@ -101495,7 +101340,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105054800 +0100" stop="20270105054900 +0100" channel="France5.fr">
+  <programme start="20270105054500 +0100" stop="20270105054600 +0100" channel="France5.fr">
     <title lang="fr">Les trois Bricochons</title>
     <sub-title lang="fr">Une surprise pour les Bricochons</sub-title>
     <desc lang="fr">Pour cacher une fête surprise, les voisins donnent aux Bricochons des missions impossibles. Sauf que pour eux, rien n'est impossible.</desc>
@@ -101517,7 +101362,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105054900 +0100" stop="20270105060500 +0100" channel="France5.fr">
+  <programme start="20270105054600 +0100" stop="20270105055400 +0100" channel="France5.fr">
     <title lang="fr">Les mini-héros de la forêt</title>
     <sub-title lang="fr">La fête du potager</sub-title>
     <desc lang="fr">Pour la fête du Potager, tout le monde doit apporter quelque chose qui vient de la forêt. Les mini-héros veulent chacun trouver le meilleur objet pour remporter le prix spécial.</desc>
@@ -101547,7 +101392,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105060500 +0100" stop="20270105061200 +0100" channel="France5.fr">
+  <programme start="20270105055400 +0100" stop="20270105061100 +0100" channel="France5.fr">
     <title lang="fr">Les contes de Lupin</title>
     <sub-title lang="fr">Les villageois volants et les pirates</sub-title>
     <desc lang="fr">Les pirates ont volé une plume magique qui permet de voler dans les airs ! Lupin prend la place du chef du village pour aller la récupérer. Mais une fois récupérée, difficile de simplement la rendre ! Voler c'est rigolo, et Lupin a envie de s'amuser…</desc>
@@ -101572,7 +101417,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105061200 +0100" stop="20270105061400 +0100" channel="France5.fr">
+  <programme start="20270105061100 +0100" stop="20270105061800 +0100" channel="France5.fr">
     <title lang="fr">Les contes de Lupin</title>
     <sub-title lang="fr">L'archère et les frères ennemis</sub-title>
     <desc lang="fr">Un prince maléfique affame les villageois et emprisonne son frère. L'archère doit intervenir, mais elle doit manger un bon repas préparé par son ami cuisinier pour réussir. Lupin refuse d'incarner un simple cuisinier, il veut être dans l'action…</desc>
@@ -101597,7 +101442,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105061400 +0100" stop="20270105062000 +0100" channel="France5.fr">
+  <programme start="20270105061800 +0100" stop="20270105062000 +0100" channel="France5.fr">
     <title lang="fr">Les contes de Lupin</title>
     <sub-title lang="fr">Le petit peintre et les perroquets jacasseurs</sub-title>
     <desc lang="fr">Une sorcière a transformé tous les villageois en perroquets ! Lupin prend la place d'un peintre qui doit enfermer la sorcière dans un tableau magique. Mais il se précipite sans réfléchir dans tout ce qu'il entreprend et met en péril sa mission…</desc>
@@ -101622,7 +101467,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105062000 +0100" stop="20270105062800 +0100" channel="France5.fr">
+  <programme start="20270105062000 +0100" stop="20270105062900 +0100" channel="France5.fr">
     <title lang="fr">Edmond et Lucy</title>
     <sub-title lang="fr">L'hiver surprise</sub-title>
     <desc lang="fr">L'hiver arrive en avance cette année. Mima n'a pas encore fini sa liste de choses à faire avant le froid et la neige. Edmond et Lucy font tout pour l'aider.</desc>
@@ -101651,7 +101496,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105062800 +0100" stop="20270105064000 +0100" channel="France5.fr">
+  <programme start="20270105062900 +0100" stop="20270105064000 +0100" channel="France5.fr">
     <title lang="fr">Edmond et Lucy</title>
     <sub-title lang="fr">Le jour le plus court</sub-title>
     <desc lang="fr">En hiver, les journées sont trop courtes, ce qui déplaît à Edmond et Lucy. Si seulement ils avaient un moyen permettant de rallonger les jours.</desc>
@@ -101677,7 +101522,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105064000 +0100" stop="20270105064900 +0100" channel="France5.fr">
+  <programme start="20270105064000 +0100" stop="20270105065200 +0100" channel="France5.fr">
     <title lang="fr">Mojo TipTop</title>
     <sub-title lang="fr">Course contre la chèvre</sub-title>
     <desc lang="fr">Mojo est une voiture tout terrain et, avec son meilleur ami Bo, ils adorent aider leurs voisins à TipTop Ville. Au garage, ils choisissent quel solution est la plus adaptée à la mission à accomplir. Grâce à leur énergie et aux plans brillants de Bo, ils trouvent toujours une solution.</desc>
@@ -101696,7 +101541,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105064900 +0100" stop="20270105070500 +0100" channel="France5.fr">
+  <programme start="20270105065200 +0100" stop="20270105070500 +0100" channel="France5.fr">
     <title lang="fr">Mojo TipTop</title>
     <sub-title lang="fr">Le soufflé dynamite</sub-title>
     <desc lang="fr">Fabio tente une nouvelle recette pour le festival du fromage, le soufflé dynamiten. Bo, Mojo et Filo s'embarquent dans une course pour livrer tous les fromages à temps.</desc>
@@ -101715,7 +101560,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105070500 +0100" stop="20270105071400 +0100" channel="France5.fr">
+  <programme start="20270105070500 +0100" stop="20270105070900 +0100" channel="France5.fr">
     <title lang="fr">Simon</title>
     <sub-title lang="fr">Milou dans la neige</sub-title>
     <desc lang="fr">Simon remarque que Milou est triste de ne pouvoir aller dans le jardin parce qu'il neige et décide de lui confectionner des bottes, qu'il récupère sur des peluches. Mais Milou s'enfuit et va se cacher. Poursuivi par les deux frères, le chat saute par la fenêtre de la cuisine. Simon retrouve Milou blotti à l'intérieur de l'arbre creux. Tandis qu'il veut lui enfiler ses bottes, Papa l'arrête. Il a une meilleure idée pour que Milou puisse se promener dans la neige ; sur une luge sur laquelle est posé un coussin…</desc>
@@ -101744,7 +101589,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105071400 +0100" stop="20270105071900 +0100" channel="France5.fr">
+  <programme start="20270105070900 +0100" stop="20270105072300 +0100" channel="France5.fr">
     <title lang="fr">Simon</title>
     <sub-title lang="fr">Les boules de neige</sub-title>
     <desc lang="fr">C'est l'hiver, le jardin est recouvert de neige et Ferdinand et Mamadou proposent à Simon une course de luges. Ils décident que Simon fera équipe avec Gaspard. Simon proteste car il trouve que son frère est trop petit. Les premières courses sont en effet un fiasco et Simon s'énerve contre Gaspard qui rentre bouder dans la maison. Mais Simon finit par comprendre que Gaspard peut l'aider à gagner car il est plus léger...</desc>
@@ -101773,7 +101618,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105071900 +0100" stop="20270105072400 +0100" channel="France5.fr">
+  <programme start="20270105072300 +0100" stop="20270105072400 +0100" channel="France5.fr">
     <title lang="fr">Simon</title>
     <sub-title lang="fr">Bataille de boules de neige</sub-title>
     <desc lang="fr">Dans le jardin enneigé, Simon et Gaspard se lancent des boules de neige et Simon arrive à toucher Gaspard tout en évitant ses boules. Le petit en a vite assez de perdre, aussi Maman arrive à sa rescousse. Simon se fait toucher par une de leurs boules mais, jamais à court d'idées, il file dans la maison et revient avec son costume de Super Lapin. Maintenant, il est imbattable et évite toutes leurs boules, même celles de Papa qui arrive en renfort. Simon parvient même à les toucher tous les trois. Impressionné, Gaspard fonce se déguiser en Capitaine Lapin pour rejoindre l'équipe de Super Lapin…</desc>
@@ -101831,7 +101676,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105072500 +0100" stop="20270105073700 +0100" channel="France5.fr">
+  <programme start="20270105072500 +0100" stop="20270105073200 +0100" channel="France5.fr">
     <title lang="fr">Bluey</title>
     <sub-title lang="fr">Les marionnettes</sub-title>
     <desc lang="fr">Bluey et Bingo enseignent les bonnes manières à Monsieur Licorne afin qu'il réussisse à inviter Maman pour un rendez-vous. Mais la situation se complique quand Monsieur Licorne mange une tique.</desc>
@@ -101860,7 +101705,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105073700 +0100" stop="20270105074400 +0100" channel="France5.fr">
+  <programme start="20270105073200 +0100" stop="20270105074000 +0100" channel="France5.fr">
     <title lang="fr">Bluey</title>
     <sub-title lang="fr">Passe le paquet</sub-title>
     <desc lang="fr">Le père de Lucky est scandalisé parce que le jeu "Passe le paquet" comporte un cadeau à chaque étage. Il change les règles pour qu'il n'y en ait plus qu'un.</desc>
@@ -101896,7 +101741,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105074400 +0100" stop="20270105074600 +0100" channel="France5.fr">
+  <programme start="20270105074000 +0100" stop="20270105075600 +0100" channel="France5.fr">
     <title lang="fr">Bluey</title>
     <sub-title lang="fr">Les reines</sub-title>
     <desc lang="fr">Bingo et Bluey jouent tour à tour la reine et sa servante. Quand elles veulent être servantes en même temps, c'est maman qui est couronnée reine après le règne chaotique de papa.</desc>
@@ -101925,7 +101770,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105074600 +0100" stop="20270105075700 +0100" channel="France5.fr">
+  <programme start="20270105075600 +0100" stop="20270105075800 +0100" channel="France5.fr">
     <title lang="fr">Bluey</title>
     <sub-title lang="fr">C'est papa qui nous emmène !</sub-title>
     <desc lang="fr">C'est au tour de papa de préparer le petit déjeuner et d'emmener les enfants à l'école, mais Bluey et Bingo ne vont pas lui rendre la tâche facile pour être à l'heure.</desc>
@@ -101952,7 +101797,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105075700 +0100" stop="20270105080000 +0100" channel="France5.fr">
+  <programme start="20270105075800 +0100" stop="20270105080000 +0100" channel="France5.fr">
     <title lang="fr">Bluey</title>
     <sub-title lang="fr">Ratpoulet</sub-title>
     <desc lang="fr">Au coucher, Bingo panique quand elle ne retrouve pas son doudou, Floppy. Avec Maman et Bluey elles refont tous les trajets parcourus en jouant ce jour-là. D'abord le balcon où elles ont fait cuire un œuf de Ratpoulet, puis la salle de bain où Papa a déposé l'œuf dans le linge. Plus loin, le salon où elles avaient transformé Papa en Ratpoulet ! Mais la piste se perd car Floppy reste introuvable. Sur le point de perdre espoir, Bingo se souvient soudain et se précipite sur le balcon : son doudou était caché dans l'œuf de Ratpoulet depuis le début.</desc>
@@ -101978,7 +101823,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105080000 +0100" stop="20270105081100 +0100" channel="France5.fr">
+  <programme start="20270105080000 +0100" stop="20270105080700 +0100" channel="France5.fr">
     <title lang="fr">Bébés Lemmings</title>
     <sub-title lang="fr">Tour de pin</sub-title>
     <desc lang="fr">Les Bébés Lemmings inventent un nouveau jeu de construction, avec des pommes de pin. Bébé Castor décide de voler la structure des Bébés Lemmings pour sa cabane.</desc>
@@ -102000,7 +101845,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105081100 +0100" stop="20270105081700 +0100" channel="France5.fr">
+  <programme start="20270105080700 +0100" stop="20270105081400 +0100" channel="France5.fr">
     <title lang="fr">Bébés Lemmings</title>
     <sub-title lang="fr">Patience ça pousse</sub-title>
     <desc lang="fr">Les Bébés Lemmings découvrent qu'avec un peu d'eau et un peu de soleil ils pourraient faire pousser des graines. Ils décident de créer un petit potager.</desc>
@@ -102018,7 +101863,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105081700 +0100" stop="20270105082400 +0100" channel="France5.fr">
+  <programme start="20270105081400 +0100" stop="20270105082000 +0100" channel="France5.fr">
     <title lang="fr">Bébés Lemmings</title>
     <sub-title lang="fr">Parkour toujours</sub-title>
     <desc lang="fr">Les bébés Lemmings traversent un parcours d'obstacles. Bébé Lynx découvre le parcours mais, en le traversant, elle le détruit entièrement.</desc>
@@ -102035,7 +101880,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105082400 +0100" stop="20270105083000 +0100" channel="France5.fr">
+  <programme start="20270105082000 +0100" stop="20270105083000 +0100" channel="France5.fr">
     <title lang="fr">Bébés Lemmings</title>
     <sub-title lang="fr">A contre-temps</sub-title>
     <desc lang="fr">Les bébés Lemmings découvrent une grotte contenant un cristal qui fait boule à facette et crée une salle de danse, mais bébé Lynx les empêche de danser.</desc>
@@ -102052,7 +101897,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105083000 +0100" stop="20270105083400 +0100" channel="France5.fr">
+  <programme start="20270105083000 +0100" stop="20270105083300 +0100" channel="France5.fr">
     <title lang="fr">Peppa Pig</title>
     <sub-title lang="fr">Le voyage à Paris</sub-title>
     <desc lang="fr">Peppa est une petite fille cochon un brin impertinente dont les aventures tendres et parfois émouvantes se terminent toujours dans de grands éclats de rire.</desc>
@@ -102088,7 +101933,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105083400 +0100" stop="20270105084000 +0100" channel="France5.fr">
+  <programme start="20270105083300 +0100" stop="20270105083900 +0100" channel="France5.fr">
     <title lang="fr">Peppa Pig</title>
     <sub-title lang="fr">Londres</sub-title>
     <desc lang="fr">A l'occasion d'Halloween, Peppa et Papy Pig ont taillé un énorme potiron. Avec l'aide de mademoiselle Rabbit, il leur faut maintenant trouver le moyen de l'apporter au concours de citrouilles organisé par l'école...</desc>
@@ -102118,7 +101963,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105084000 +0100" stop="20270105084500 +0100" channel="France5.fr">
+  <programme start="20270105083900 +0100" stop="20270105084400 +0100" channel="France5.fr">
     <title lang="fr">Peppa Pig</title>
     <sub-title lang="fr">Une journée romaine</sub-title>
     <desc lang="fr">A l'école, à la maison ou au terrain de jeu, Peppa Pig et ses amis vont de découverte en découverte. Chaque aventure est prétexte à s'amuser et à apprendre.</desc>
@@ -102146,7 +101991,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105084500 +0100" stop="20270105090000 +0100" channel="France5.fr">
+  <programme start="20270105084400 +0100" stop="20270105084500 +0100" channel="France5.fr">
     <title lang="fr">Peppa Pig</title>
     <sub-title lang="fr">Pizza ! Pizza !</sub-title>
     <desc lang="fr">Mamie et Papy Cochon viennent pour un dîner avec maman et papa Cochon, mais Peppa et George sont trop fatigués pour aller au lit, jusqu'à ce qu'on leur raconte une histoire.</desc>
@@ -102170,7 +102015,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105090000 +0100" stop="20270105090100 +0100" channel="France5.fr">
+  <programme start="20270105084500 +0100" stop="20270105085900 +0100" channel="France5.fr">
     <title lang="fr">Les trois Bricochons</title>
     <sub-title lang="fr">Le Farfeuillu</sub-title>
     <desc lang="fr">Les Bricochons aident Driss et Rebecca à faire du camping en dressant un campement parfait. Tout s'annonce idéal jusqu'à qu'ils entendent des bruits inquiétants.</desc>
@@ -102196,7 +102041,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105090100 +0100" stop="20270105091000 +0100" channel="France5.fr">
+  <programme start="20270105085900 +0100" stop="20270105091000 +0100" channel="France5.fr">
     <title lang="fr">Les trois Bricochons</title>
     <sub-title lang="fr">Porte qui grince, porte qui coince !</sub-title>
     <desc lang="fr">La porte de Fred et Dana grince. Ils appellent les Cochons Bricoleurs pour la réparer. Ceux-ci décident de l'améliorer et construisent une porte mais oublient comment l'ouvrir.</desc>
@@ -102220,7 +102065,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105091000 +0100" stop="20270105091400 +0100" channel="France5.fr">
+  <programme start="20270105091000 +0100" stop="20270105091500 +0100" channel="France5.fr">
     <title lang="fr">Trotro et Zaza</title>
     <sub-title lang="fr">Les Pralinettes de Grandanette</sub-title>
     <desc lang="fr">Cet après-midi, Grandanette rend visite à Trotro et Zaza et elle a apporté le goûter : ses fameuses "pralinettes" maison, que Trotro adore vraiment.</desc>
@@ -102240,7 +102085,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105091400 +0100" stop="20270105092000 +0100" channel="France5.fr">
+  <programme start="20270105091500 +0100" stop="20270105091600 +0100" channel="France5.fr">
     <title lang="fr">Trotro et Zaza</title>
     <sub-title lang="fr">Trotro et Zaza déménagent</sub-title>
     <desc lang="fr">Trotro et Zaza doivent ranger leur chambre avant de commencer à jouer. Mais il y a beaucoup trop de bazar. Heureusement, Trotro a une petite idée.</desc>
@@ -102260,7 +102105,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105092000 +0100" stop="20270105093500 +0100" channel="France5.fr">
+  <programme start="20270105091600 +0100" stop="20270105093500 +0100" channel="France5.fr">
     <title lang="fr">Les Moodz</title>
     <sub-title lang="fr">Zoumzoum oublie tout</sub-title>
     <desc lang="fr">Après avoir été déçu par ses piètres performances à des jeux de mémoire, Zoumzoum découvre que sa mémoire s'active lorsqu'il bouge.</desc>
@@ -102382,7 +102227,7 @@
       <value>Tout public</value>
     </rating>
   </programme>
-  <programme start="20270105120500 +0100" stop="20270105125300 +0100" channel="France5.fr">
+  <programme start="20270105120500 +0100" stop="20270105130000 +0100" channel="France5.fr">
     <title lang="fr">Cuisine vietnamienne : tous les phôs sont au vert</title>
     <desc lang="fr">Phagocytée par les cuisines thaï, chinoise et japonaise, la cuisine vietnamienne a longtemps été la grande oubliée de la gastronomie asiatique, mais s'affirme enfin parmi ses voisines. Preuve s'il en est de sa richesse, le guide Michelin vient de publier son premier ouvrage 100% vietnamien. Quatre chefs ont été́ récompensés d'une étoile. Certains plats sont désormais incontournables en France : la traditionnelle soupe Phô, ou encore le sandwich Bahn-Mi et, bien sûr, les nems qui ont vu le jour non loin de Hanoï, vers 1740. Ces mets réputés ne constituent qu'une infime partie d'une gastronomie complexe et fascinante, liée à l'histoire du pays et à sa géographie.</desc>
     <credits>
@@ -102394,22 +102239,6 @@
     <date>2024</date>
     <category lang="fr">Art de vivre</category>
     <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/3420b5ced2a24669baf7c5c5d4ed6e72/version/0/width/640/height/360" />
-    <country lang="fr">français</country>
-    <subtitles type="teletext" />
-    <rating system="CSA">
-      <value>Tout public</value>
-    </rating>
-  </programme>
-  <programme start="20270105125300 +0100" stop="20270105130000 +0100" channel="France5.fr">
-    <title lang="fr">Planète découverte</title>
-    <sub-title lang="fr">Bretagne, l'archipel de Bréhat</sub-title>
-    <desc lang="fr">Série d'animation produite par Melting Productions, avec la participation de France Télévisions et du WWF France. Réalisation : Thierry Garance et Juan Rodriguez Scénario et Dialogue : François Rollin, d'après la BD " Pandas dans la brume " de Tignous. Musique : Tryo.</desc>
-    <credits>
-      <director>Pierre Brouwers</director>
-    </credits>
-    <date>2019</date>
-    <category lang="fr">Découvertes</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/d162e9c4b36b487d8f9a16c506d1d50d/version/0/width/640/height/360" />
     <country lang="fr">français</country>
     <subtitles type="teletext" />
     <rating system="CSA">
@@ -102655,7 +102484,7 @@
     <date>2026</date>
     <category lang="fr">Culture</category>
     <category lang="fr">Cinéma</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/c586a7757d974bad86074792dc7bc29b/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/ffd0d7cdcfa24121bfb021cd5661a6fe/version/0/width/640/height/360" />
     <country lang="fr">français</country>
     <subtitles type="teletext" />
     <rating system="CSA">
@@ -123137,7 +122966,7 @@
   </programme>
   <programme start="20270108183500 +0100" stop="20270108194000 +0100" channel="M6.fr">
     <title lang="fr">Money Drop</title>
-    <desc lang="fr">Un couple de candidats dispose, dès son entrée sur le plateau, de 250 000 euros. Son but ? Essayer de conserver cette somme jusqu'au bout en défiant les trappes de Money Drop. Pour y parvenir, les deux candidats vont devoir répondre à huit questions de culture générale. A chaque question, ils devront miser la totalité de leur argent.</desc>
+    <desc lang="fr">8 questions, 4 trappes impitoyables, 100 000 € en cash, 1 lingot d'or et jusqu'à 200 000 € à gagner : à chaque étape, un binôme choisit entre deux thèmes et répartit ses liasses, sans jamais couvrir les quatre trappes à la fois. Sous la pres...</desc>
     <credits>
       <presenter>Olivier Minne</presenter>
     </credits>
@@ -123748,7 +123577,7 @@
     </credits>
     <date>2017</date>
     <category lang="fr">Téléréalité</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/2f67986b4dd54b7cb8d07159d40c9b05/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/2261b858d1fc41529ebbd719a7f4fd41/version/0/width/640/height/360" />
     <country lang="fr">français</country>
     <subtitles type="teletext" />
     <rating system="CSA">
@@ -123765,7 +123594,7 @@
     </credits>
     <date>2017</date>
     <category lang="fr">Téléréalité</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/2f67986b4dd54b7cb8d07159d40c9b05/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/2261b858d1fc41529ebbd719a7f4fd41/version/0/width/640/height/360" />
     <country lang="fr">français</country>
     <episode-num system="xmltv_ns">1.5.</episode-num>
     <subtitles type="teletext" />
@@ -123783,7 +123612,7 @@
     </credits>
     <date>2018</date>
     <category lang="fr">Téléréalité</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/2f67986b4dd54b7cb8d07159d40c9b05/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/2261b858d1fc41529ebbd719a7f4fd41/version/0/width/640/height/360" />
     <country lang="fr">français</country>
     <subtitles type="teletext" />
     <rating system="CSA">
@@ -123800,7 +123629,7 @@
     </credits>
     <date>2018</date>
     <category lang="fr">Téléréalité</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/2f67986b4dd54b7cb8d07159d40c9b05/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/2261b858d1fc41529ebbd719a7f4fd41/version/0/width/640/height/360" />
     <country lang="fr">français</country>
     <subtitles type="teletext" />
     <rating system="CSA">
@@ -123835,7 +123664,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">4.11.</episode-num>
     <subtitles type="teletext" />
@@ -123871,7 +123700,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">4.12.</episode-num>
     <subtitles type="teletext" />
@@ -123906,7 +123735,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">4.13.</episode-num>
     <subtitles type="teletext" />
@@ -123942,7 +123771,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">4.14.</episode-num>
     <subtitles type="teletext" />
@@ -123978,7 +123807,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">4.15.</episode-num>
     <subtitles type="teletext" />
@@ -124768,7 +124597,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.0.</episode-num>
     <subtitles type="teletext" />
@@ -124804,7 +124633,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.1.</episode-num>
     <subtitles type="teletext" />
@@ -124840,7 +124669,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.2.</episode-num>
     <subtitles type="teletext" />
@@ -124876,7 +124705,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.3.</episode-num>
     <subtitles type="teletext" />
@@ -125157,7 +124986,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.1.</episode-num>
     <subtitles type="teletext" />
@@ -125193,7 +125022,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.2.</episode-num>
     <subtitles type="teletext" />
@@ -125229,7 +125058,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.3.</episode-num>
     <subtitles type="teletext" />
@@ -125265,7 +125094,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.4.</episode-num>
     <subtitles type="teletext" />
@@ -125560,7 +125389,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.2.</episode-num>
     <subtitles type="teletext" />
@@ -125596,7 +125425,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.3.</episode-num>
     <subtitles type="teletext" />
@@ -125632,7 +125461,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.4.</episode-num>
     <subtitles type="teletext" />
@@ -125668,7 +125497,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.5.</episode-num>
     <subtitles type="teletext" />
@@ -125752,7 +125581,7 @@
     </credits>
     <date>2023</date>
     <category lang="fr">Drame</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/da39c6adafc54bed89d8360336ba21d5/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/0e04380c39274931a4a52a709158d958/version/0/width/640/height/360" />
     <country lang="fr">germano-austro-helvético-britannique</country>
     <rating system="CSA">
       <value>-10</value>
@@ -125946,7 +125775,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.3.</episode-num>
     <subtitles type="teletext" />
@@ -125982,7 +125811,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.4.</episode-num>
     <subtitles type="teletext" />
@@ -126018,7 +125847,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.5.</episode-num>
     <subtitles type="teletext" />
@@ -126054,7 +125883,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.6.</episode-num>
     <subtitles type="teletext" />
@@ -126334,7 +126163,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.4.</episode-num>
     <subtitles type="teletext" />
@@ -126370,7 +126199,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.5.</episode-num>
     <subtitles type="teletext" />
@@ -126406,7 +126235,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.6.</episode-num>
     <subtitles type="teletext" />
@@ -126442,7 +126271,7 @@
     </credits>
     <date>2007</date>
     <category lang="fr">Policier</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a61305cb19cd4e9296fc850f42873f13/version/0/width/640/height/360" />
+    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/90208e2631ce4de099bbaa2e30b4c613/version/0/width/640/height/360" />
     <country lang="fr">américain</country>
     <episode-num system="xmltv_ns">5.7.</episode-num>
     <subtitles type="teletext" />
@@ -129926,7 +129755,7 @@
   <programme start="20270101024000 +0100" stop="20270101060000 +0100" channel="Numero23.fr">
     <title lang="fr">Pause</title>
     <category lang="fr">Magazine</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/1/15179133.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/4/15178423.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -134551,7 +134380,7 @@
   <programme start="20270101034300 +0100" stop="20270101064000 +0100" channel="RMCDecouverte.fr">
     <title lang="fr">Pause</title>
     <category lang="fr">Magazine</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/1/15179133.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/4/15178423.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -137992,7 +137821,7 @@
     <title lang="fr">Conor McGregor : Toxique</title>
     <desc lang="fr">Entre légende et illusion, autodestruction et rédemption, "Toxique" retrace l'ascension fulgurante et la chute spectaculaire de celui qui a changé le MMA à jamais.</desc>
     <category lang="fr">Documentaire</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/15187741.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/3/6/15187637.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -138490,7 +138319,7 @@
     <title lang="fr">Conor McGregor : Toxique</title>
     <desc lang="fr">Entre légende et illusion, autodestruction et rédemption, "Toxique" retrace l'ascension fulgurante et la chute spectaculaire de celui qui a changé le MMA à jamais.</desc>
     <category lang="fr">Documentaire</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/7/15187741.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/7/3/6/15187637.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -138841,7 +138670,7 @@
   <programme start="20270101070000 +0100" stop="20270101090000 +0100" channel="RMCSport2.fr">
     <title lang="fr">Pause</title>
     <category lang="fr">Magazine</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/1/15179133.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/4/15178423.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -138905,7 +138734,7 @@
   <programme start="20270102080000 +0100" stop="20270102090000 +0100" channel="RMCSport2.fr">
     <title lang="fr">Pause</title>
     <category lang="fr">Magazine</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/1/15179133.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/4/15178423.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -139034,7 +138863,7 @@
   <programme start="20270104080000 +0100" stop="20270104090000 +0100" channel="RMCSport2.fr">
     <title lang="fr">Pause</title>
     <category lang="fr">Magazine</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/1/15179133.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/4/15178423.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -139098,7 +138927,7 @@
   <programme start="20270105080000 +0100" stop="20270105090000 +0100" channel="RMCSport2.fr">
     <title lang="fr">Pause</title>
     <category lang="fr">Magazine</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/1/15179133.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/4/15178423.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -139162,7 +138991,7 @@
   <programme start="20270106080000 +0100" stop="20270106090000 +0100" channel="RMCSport2.fr">
     <title lang="fr">Pause</title>
     <category lang="fr">Magazine</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/1/15179133.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/4/15178423.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -139226,7 +139055,7 @@
   <programme start="20270107080000 +0100" stop="20270107090000 +0100" channel="RMCSport2.fr">
     <title lang="fr">Pause</title>
     <category lang="fr">Magazine</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/1/15179133.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/4/15178423.jpg" />
     <rating system="CSA">
       <value>Tout public</value>
     </rating>
@@ -144111,6 +143940,7 @@
     <desc lang="fr">Le magazine "Sept à Huit" revient sur les faits marquants de l'actualité avec des reportages, des enquêtes, des récits d'évasion et de grands documents en France comme à l'étranger. Audrey Crespo-Mara y signe, également, des portraits événements et exclusifs de personnalités, stars ou anonymes.</desc>
     <credits>
       <presenter>Harry Roselmack</presenter>
+      <guest> Vianney</guest>
     </credits>
     <date>2027</date>
     <category lang="fr">Société</category>
@@ -147763,7 +147593,7 @@
   <programme start="20270102120500 +0100" stop="20270102123500 +0100" channel="TF1SeriesFilms.fr">
     <title lang="fr">Au nom de la vérité</title>
     <sub-title lang="fr">L'allumeuse</sub-title>
-    <desc lang="fr">L'allumeuse - Chacun d'entre nous s'est déjà retrouvé au moins une fois, au cœur de la tourmente... "Au nom de la vérité" s'attache à des héros du quotidien en prise avec une décision capitale. Chaque épisode est une tranche de vie dans laquelle...</desc>
+    <desc lang="fr">Chacun d'entre nous s'est déjà retrouvé au moins une fois, au cœur de la tourmente... "Au nom de la vérité" s'attache à des héros du quotidien en prise avec une décision capitale. Chaque épisode est une tranche de vie dans laquelle chacun peut s'identifier ou projeter sa propre famille. Ces moments qui dérapent, ces accidents de la vie, ces histoires secrètes qui encombrent notre quotidien... C'est tout l'univers de votre nouvelle série.</desc>
     <credits>
       <guest>Serenity Fiction</guest>
     </credits>
@@ -153078,7 +152908,7 @@
     <sub-title lang="fr">Foie gras, bûches, caviar, homard : enquête sur les produits stars des fêtes</sub-title>
     <desc lang="fr">La fin d'année est synonyme de repas de fête avec des produits à l'honneur pour Noël et Nouvel An. Il y a les produits stars comme le foie gras, le saumon et la bûche. Mais aussi l'incontournable plateau de fruits de mer ou encore les mets d'exception symbolisés par le homard et surtout le caviar.</desc>
     <category lang="fr">Magazine de société</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/5/5/16493558.jpg" />
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/0/9/15191903.jpg" />
     <episode-num system="xmltv_ns">10.222.</episode-num>
     <rating system="CSA">
       <value>Tout public</value>
@@ -163576,7 +163406,7 @@
   </programme>
   <programme start="20270108151500 +0100" stop="20270108174500 +0100" channel="beINSPORTS2.fr">
     <title lang="fr">Football américain : NFL</title>
-    <desc lang="fr">Diffusion d'un match de la NFL (National Football League), championnat de football américain se déroulant aux Etats-Unis et s'achevant par un événement majeur : le Super Bowl. La première saison de cette ligue a été jouée en 1920. </desc>
+    <desc lang="fr">Titre de l'AFC Nord en jeu. Portée par l'attaque aérienne la plus dévastatrice de la NFL, la franchise de l'Ohio a l'occasion d'ouvrir l'année 2027 avec une couronne de division face à des Ravens décimés qui jouent désormais pour l'honneur. Leaders de l'AFC Nord (10-5), les Cincinnati Bengals sortent d'une large victoire sur la pelouse d'Indianapolis (41-23). Mais la force de frappe principale demeure dans les airs : Joe Burrow (4 133 yards, 36 touchdowns cette saison) dirige la meilleure attaque aérienne de la ligue en s'appuyant sur Ja'Marr Chase et Tee Higgins. Malgré un départ prometteur (4-1), les Baltimore Ravens (5-9-1) ont sombré sous l'avalanche de blessures.</desc>
     <date>2026</date>
     <category lang="fr">Par équipes</category>
     <category lang="fr">Football américain</category>
