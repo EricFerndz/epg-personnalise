@@ -39,27 +39,24 @@ jobs:
           cp config/channels.json xmltvfr/config/channels.json
           cp config/config.json xmltvfr/config/config.json
 
-      - name: Vérifier les identifiants des chaînes
+      - name: Diagnostiquer les fichiers de configuration
         run: |
-          python - <<'PY'
-          import json
-          from pathlib import Path
+          echo "=== Fichier source ==="
+          ls -l config/channels.json
+          wc -c config/channels.json
+          head -c 100 config/channels.json
 
-          with open("xmltvfr/config/channels.json", encoding="utf-8") as f:
-              selected = json.load(f)
+          echo ""
+          echo "=== Fichier copié ==="
+          ls -l xmltvfr/config/channels.json
+          wc -c xmltvfr/config/channels.json
+          head -c 100 xmltvfr/config/channels.json
 
-          dossier = Path("xmltvfr/resources/channel_config")
-          fichiers = list(dossier.rglob("*.json")) if dossier.exists() else []
-
-          print("Chaînes sélectionnées :", len(selected))
-          print("Fichiers de référence :", len(fichiers))
-
-          contenus = [p.read_text(encoding="utf-8") for p in fichiers]
-
-          for chaine in selected:
-              trouvee = any('"' + chaine + '"' in contenu for contenu in contenus)
-              print(("OK : " if trouvee else "ABSENTE : ") + chaine)
-          PY
+          echo ""
+          echo "=== Vérification JSON ==="
+          python -m json.tool config/channels.json > /dev/null
+          python -m json.tool xmltvfr/config/channels.json > /dev/null
+          echo "Les deux fichiers JSON sont valides."
 
       - name: Générer le guide
         working-directory: xmltvfr
