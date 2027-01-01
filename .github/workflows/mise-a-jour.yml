@@ -38,7 +38,25 @@ jobs:
         run: |
           cp config/channels.json xmltvfr/config/channels.json
           cp config/config.json xmltvfr/config/config.json
+     
+      - name: Vérifier les identifiants des chaînes
+        working-directory: xmltvfr
+        run: |
+          python - <<'PY'
+          import json
+          import os
 
+          with open("config/channels.json", encoding="utf-8") as f:
+              selected = json.load(f)
+
+          print("Nombre de chaînes sélectionnées :", len(selected))
+
+          for root, dirs, files in os.walk("resources"):
+              for file in files:
+                  if file.endswith(".json"):
+                      print("Fichier de référence :", os.path.join(root, file))
+          PY
+    
       - name: Générer le guide
         working-directory: xmltvfr
         run: php manager.php export
