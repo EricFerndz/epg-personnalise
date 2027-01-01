@@ -39,8 +39,7 @@ jobs:
           cp config/channels.json xmltvfr/config/channels.json
           cp config/config.json xmltvfr/config/config.json
      
-      - name: Vérifier les identifiants des chaînes
-        working-directory: xmltvfr
+            - name: Vérifier les identifiants des chaînes
         run: |
           python - <<'PY'
           import json
@@ -51,7 +50,7 @@ jobs:
 
           print("Nombre de chaînes sélectionnées :", len(selected))
 
-          for root, dirs, files in os.walk("resources"):
+          for root, dirs, files in os.walk("xmltvfr/resources"):
               for file in files:
                   if file.endswith(".json"):
                       print("Fichier de référence :", os.path.join(root, file))
