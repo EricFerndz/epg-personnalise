@@ -1,0 +1,64 @@
+
+name: Mise à jour automatique EPG
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupérer notre dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: curl, zip, mbstring, xml, dom, simplexml, xmlreader, intl
+          tools: composer
+
+      - name: Récupérer XML TV Fr
+        uses: actions/checkout@v4
+        with:
+          repository: racacax/XML-TV-Fr
+          path: xmltvfr
+
+      - name: Installer les dépendances
+        working-directory: xmltvfr
+        run: composer install --no-interaction --prefer-dist
+
+      - name: Copier notre configuration
+        run: |
+          cp config/channels.json xmltvfr/config/channels.json
+          cp config/config.json xmltvfr/config/config.json
+
+      - name: Générer le guide
+        working-directory: xmltvfr
+        run: php manager.php export
+
+      - name: Vérifier le fichier généré
+        run: |
+          test -s xmltvfr/var/export/xmltv_fr_selection_personnalisee.xml
+
+      - name: Préparer la publication
+        run: |
+          cp xmltvfr/var/export/xmltv_fr_selection_personnalisee.xml ./xmltv_fr_selection_personnalisee.xml
+
+      - name: Publier le guide
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add xmltv_fr_selection_personnalisee.xml
+          if git diff --cached --quiet; then
+            echo "Aucune modification."
+          else
+            git commit -m "Mise à jour automatique du guide TV"
+            git push
+          fi
