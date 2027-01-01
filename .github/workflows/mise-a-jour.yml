@@ -51,6 +51,26 @@ jobs:
         run: |
           cp xmltvfr/var/export/xmltv_fr_selection_personnalisee.xml ./xmltv_fr_selection_personnalisee.xml
 
+      
+      - name: Corriger les icônes de classification
+        run: |
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+
+          fichier = "xmltv_fr_selection_personnalisee.xml"
+          arbre = ET.parse(fichier)
+          racine = arbre.getroot()
+
+          for programme in racine.findall("programme"):
+              for rating in programme.findall("rating"):
+                  for icone in list(rating.findall("icon")):
+                      rating.remove(icone)
+
+          arbre.write(fichier, encoding="utf-8", xml_declaration=True)
+
+          print("Correction des pictogrammes terminée.")
+          PY
+
       - name: Publier le guide
         run: |
           git config user.name "github-actions[bot]"
