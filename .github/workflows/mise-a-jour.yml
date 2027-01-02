@@ -102,11 +102,16 @@ jobs:
           print("Correction des pictogrammes terminée.")
           PY
 
+      - name: Créer le fichier compressé GZIP
+        run: |
+          gzip -n -c xmltv_fr_selection_personnalisee.xml > xmltv_fr_selection_personnalisee.xml.gz
+          ls -lh xmltv_fr_selection_personnalisee.xml*
+
       - name: Publier le guide
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add xmltv_fr_selection_personnalisee.xml
+          git add xmltv_fr_selection_personnalisee.xml xmltv_fr_selection_personnalisee.xml.gz
           if git diff --cached --quiet; then
             echo "Aucune modification."
           else
